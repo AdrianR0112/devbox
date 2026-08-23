@@ -4,6 +4,7 @@ import Base from '../../layouts/Base.astro';
 import Tag from '../../components/Tag.astro';
 import Deliverable from '../../components/Deliverable.astro';
 import Icon from '../../components/Icon.astro';
+import Gallery from '../../components/Gallery.astro';
 
 export async function getStaticPaths() {
   const entradas = (await getCollection('entradas')).sort(
@@ -46,8 +47,16 @@ const iso = d.fecha.toISOString().slice(0, 10);
       <span class="crumbs__now">{d.tipo}</span>
     </nav>
 
-    <!-- Único campo cobalto de esta vista -->
-    <header class="head module module--lg module--cobalt on-cobalt">
+    {
+      d.portada && (
+        <figure class="cover module module--lg">
+          <img src={d.portada.src} alt={d.portada.alt} loading="eager" decoding="async" />
+        </figure>
+      )
+    }
+
+    <!-- Único campo de marca de esta vista -->
+    <header class="head module module--lg module--brand on-brand">
       <h1>{d.titulo}</h1>
       <p class="head__lead">{d.resumen}</p>
     </header>
@@ -67,6 +76,7 @@ const iso = d.fecha.toISOString().slice(0, 10);
     <div class="layout">
       <article class="prose">
         <Content />
+        <Gallery imagenes={d.imagenes} />
       </article>
 
       <aside class="rail" aria-label="Datos de la entrega">
@@ -178,8 +188,23 @@ const iso = d.fecha.toISOString().slice(0, 10);
     text-decoration: none;
     transition: color var(--fast) var(--ease);
   }
-  .crumbs a:hover { color: var(--cobalt); }
+  .crumbs a:hover { color: var(--brand-mark); }
   .crumbs__now { color: var(--ink); }
+
+  /* Panel grande a sangre (--r-lg): la portada es la primera imagen que
+     ve el profesor, así que comparte el radio de los paneles de marca
+     en vez del --r-sm de las imágenes de prosa. */
+  .cover {
+    margin-top: var(--s-6);
+    overflow: hidden;
+    padding: 0;
+  }
+  .cover img {
+    display: block;
+    width: 100%;
+    max-height: 420px;
+    object-fit: cover;
+  }
 
   .head {
     padding: var(--s-12) var(--s-8);
@@ -189,7 +214,7 @@ const iso = d.fecha.toISOString().slice(0, 10);
   .head h1 { max-width: 22ch; }
   .head__lead {
     max-width: 64ch;
-    color: var(--on-cobalt-muted);
+    color: var(--on-brand-muted);
     line-height: 1.55;
     text-wrap: pretty;
   }
@@ -251,7 +276,7 @@ const iso = d.fecha.toISOString().slice(0, 10);
     transition: background var(--fast) var(--ease), color var(--fast) var(--ease);
   }
   .links a span { margin-right: auto; }
-  .links a:hover { background: var(--paper); color: var(--cobalt); }
+  .links a:hover { background: var(--paper); color: var(--brand-mark); }
 
   .ficha {
     display: grid;

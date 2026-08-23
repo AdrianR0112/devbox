@@ -6,6 +6,16 @@ fecha: 2026-07-14
 autores: ["Steveen Paredes", "Kevin Peñafiel", "Erick Agilar", "Adrian Romero", "Steeven Toala", "Gabriel Llerena"]
 resumen: "Aplicación de gestión de inventario con control de acceso por rol, historial de movimientos y reportes exportables. Incluye modelo entidad-relación y pruebas de aceptación."
 tecnologias: ["Astro", "PostgreSQL", "Node", "Vitest"]
+portada:
+  src: "/images/entradas/inventario-portada.svg"
+  alt: "Ilustración de tres bloques de almacenamiento apilados con artículos representados como puntos, sobre el degradado de marca."
+imagenes:
+  - src: "/images/entradas/inventario-er.svg"
+    alt: "Diagrama entidad-relación con articulo y movimiento en el centro y ubicacion de origen y destino a los lados."
+    caption: "Modelo entidad-relación: el saldo se deriva de movimiento, nunca se almacena."
+  - src: "/images/entradas/inventario-roles.svg"
+    alt: "Tres roles apilados en orden ascendente: Consulta, Operación y Supervisión, cada uno con sus permisos."
+    caption: "Jerarquía de permisos acumulativos entre los tres roles."
 entregable:
   etiqueta: "Informe técnico del proyecto"
   url: "/entregables/inventario-informe.pdf"

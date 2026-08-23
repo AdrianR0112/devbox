@@ -1,5 +1,4 @@
 ---
-import Logo from './Logo.astro';
 import ThemeToggle from './ThemeToggle.astro';
 
 const path = Astro.url.pathname.replace(/\/+$/, '') || '/';
@@ -22,11 +21,8 @@ const links = [
 
 <header class="nav">
   <div class="container nav__inner">
-    <a href="/" class="mark" aria-label="DevBox — inicio">
-      <span class="mark__glyph" aria-hidden="true">
-        <Logo size={26} />
-      </span>
-      <span class="mark__word">DevBox</span>
+    <a href="/" class="mark" aria-label="DevNova — inicio">
+      <span class="mark__word">Dev<span class="mark__word--nova">Nova</span></span>
     </a>
 
     <nav class="tabs" aria-label="Principal">
@@ -65,23 +61,28 @@ const links = [
   .mark {
     display: inline-flex;
     align-items: center;
-    gap: var(--s-2);
-    height: 40px;
     padding-right: var(--s-1);
     text-decoration: none;
     flex-shrink: 0;
+    transition: color var(--fast) var(--ease);
   }
-  /* El mismo gesto que ya hace la marca del pie: el sitio tiene un solo
-     tic de marca y la barra no lo tenía. */
-  .mark__glyph {
-    display: flex;
-    transition: transform var(--base) var(--ease);
-  }
-  .mark:hover .mark__glyph { transform: rotate(-8deg); color: var(--cobalt); }
+  .mark:hover { color: var(--brand-mark); }
   .mark__word {
     font-weight: 700;
-    font-size: 1.0625rem;
+    font-size: var(--t-h2);
     letter-spacing: -0.02em;
+  }
+  /* "Nova" en el degradado de marca del logotipo aportado —cian a
+     violeta en diagonal, la misma dirección que trazan las letras del
+     wordmark original—; "Dev" se queda en --ink (o en --brand-mark en
+     hover, heredado de .mark), igual que el resto del texto de la
+     barra. Única excepción de texto con degradado del sitio, ver
+     DESIGN.md → Don't. */
+  .mark__word--nova {
+    background: linear-gradient(45deg, var(--brand-nova-from), var(--brand-nova-mid), var(--brand-nova-to));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
   }
 
   .tabs {
@@ -104,15 +105,15 @@ const links = [
     transition: color var(--fast) var(--ease), background var(--fast) var(--ease);
   }
   .tab:hover {
-    color: var(--cobalt);
-    background: color-mix(in srgb, var(--cobalt) 8%, transparent);
+    color: var(--brand-mark);
+    background: color-mix(in srgb, var(--brand-mark) 8%, transparent);
   }
   .tab[aria-current='page'] {
-    background: var(--cobalt);
-    color: var(--on-cobalt);
+    background: var(--brand);
+    color: var(--on-brand);
     font-weight: 650;
   }
-  .tab[aria-current='page']:focus-visible { outline-color: var(--on-cobalt); }
+  .tab[aria-current='page']:focus-visible { outline-color: var(--on-brand); }
 
   /* ---- Avance de lectura ----
      Se apoya en el filete inferior de la barra en vez de añadir una
@@ -126,7 +127,7 @@ const links = [
     bottom: -1px;
     width: 100%;
     height: 2px;
-    background: var(--cobalt);
+    background: var(--brand-mark);
     transform: scaleX(0);
     transform-origin: 0 50%;
   }
@@ -149,7 +150,6 @@ const links = [
 
   @media (max-width: 560px) {
     .nav__inner { gap: var(--s-3); }
-    .mark__word { display: none; }
     .tab { padding: 0 var(--s-2); }
   }
 </style>

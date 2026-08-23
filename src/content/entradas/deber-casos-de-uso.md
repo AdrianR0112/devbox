@@ -6,6 +6,9 @@ fecha: 2026-06-10
 autores: ["Steveen Paredes", "Kevin Peñafiel", "Erick Agilar", "Adrian Romero", "Steeven Toala", "Gabriel Llerena"]
 resumen: "Ocho casos de uso del sistema de inventario, cada uno con actor, precondición, flujo principal, flujos alternativos y criterios de aceptación verificables."
 tecnologias: ["UML", "Gherkin"]
+portada:
+  src: "/images/entradas/casos-de-uso-portada.svg"
+  alt: "Figura de actor conectada por una flecha a un óvalo de caso de uso, sobre el degradado de marca."
 entregable:
   etiqueta: "Especificación de casos de uso"
   url: "/entregables/casos-de-uso.pdf"

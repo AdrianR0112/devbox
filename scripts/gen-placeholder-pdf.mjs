@@ -54,7 +54,7 @@ const entregables = [
 
 for (const [archivo, titulo] of entregables) {
   const bytes = pdf([
-    'DevBox - entregable de marcador de posicion',
+    'DevNova - entregable de marcador de posicion',
     '',
     titulo,
     '',

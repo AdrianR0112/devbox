@@ -6,6 +6,16 @@ fecha: 2026-06-28
 autores: ["Steveen Paredes", "Kevin Peñafiel", "Erick Agilar", "Adrian Romero", "Steeven Toala", "Gabriel Llerena"]
 resumen: "Descomposición de una tabla plana de matrículas hasta tercera forma normal, con justificación de cada dependencia funcional eliminada y el costo en consultas."
 tecnologias: ["PostgreSQL", "SQL"]
+portada:
+  src: "/images/entradas/normalizacion-portada.svg"
+  alt: "Una tabla ancha dividida por una flecha en dos tablas más pequeñas y enlazadas, sobre el degradado de marca."
+imagenes:
+  - src: "/images/entradas/normalizacion-1fn.svg"
+    alt: "Tabla plana de matrículas en primera forma normal, con columnas repetidas curso 1, curso 2 y curso 3 y celdas vacías."
+    caption: "Partida: 1FN con columnas repetidas y celdas vacías."
+  - src: "/images/entradas/normalizacion-3fn.svg"
+    alt: "Tres tablas enlazadas —estudiante, curso y matrícula— en tercera forma normal, sin celdas vacías."
+    caption: "Llegada: 3FN en tres tablas, ninguna celda vacía."
 entregable:
   etiqueta: "Taller resuelto y esquema SQL"
   url: "/entregables/normalizacion-taller.pdf"

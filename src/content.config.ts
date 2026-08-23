@@ -18,6 +18,24 @@ const entradas = defineCollection({
         formato: z.string().optional(),
       })
       .optional(),
+    /** Imagen de portada: encabeza la tarjeta del índice y la propia entrada. */
+    portada: z
+      .object({
+        src: z.string(),
+        alt: z.string(),
+      })
+      .optional(),
+    /** Imágenes adicionales, más allá de las que el cuerpo Markdown ya admite
+     *  con `![]()`: forman la galería que cierra la entrada. */
+    imagenes: z
+      .array(
+        z.object({
+          src: z.string(),
+          alt: z.string(),
+          caption: z.string().optional(),
+        })
+      )
+      .default([]),
     repo: z.string().url().optional(),
     demo: z.string().url().optional(),
     /** Marca visible en la interfaz mientras el contenido no sea real. */

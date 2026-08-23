@@ -1,0 +1,22 @@
+<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2ec2ed"/>
+      <stop offset="55%" stop-color="#4993da"/>
+      <stop offset="100%" stop-color="#6873ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="12" stroke-linecap="round" stroke-linejoin="round" opacity="0.94">
+    <line x1="230" y1="430" x2="830" y2="430"/>
+    <rect x="270" y="260" width="160" height="140" rx="16"/>
+    <rect x="460" y="210" width="180" height="190" rx="16"/>
+    <rect x="670" y="290" width="130" height="110" rx="16"/>
+    <circle cx="315" cy="320" r="11" fill="#ffffff" stroke="none"/>
+    <circle cx="385" cy="320" r="11" fill="#ffffff" stroke="none"/>
+    <circle cx="510" cy="270" r="11" fill="#ffffff" stroke="none"/>
+    <circle cx="590" cy="270" r="11" fill="#ffffff" stroke="none"/>
+    <circle cx="510" cy="330" r="11" fill="#ffffff" stroke="none"/>
+    <circle cx="715" cy="345" r="11" fill="#ffffff" stroke="none"/>
+  </g>
+</svg>

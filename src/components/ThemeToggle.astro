@@ -33,10 +33,10 @@ import Icon from './Icon.astro';
       var siguiente = document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark';
       document.documentElement.dataset.theme = siguiente;
       try {
-        localStorage.setItem('devbox-tema', siguiente);
+        localStorage.setItem('devnova-tema', siguiente);
       } catch (e) {}
       var meta = document.querySelector('meta[name="theme-color"]');
-      if (meta) meta.setAttribute('content', siguiente === 'dark' ? '#0E0F11' : '#1A1AF0');
+      if (meta) meta.setAttribute('content', siguiente === 'dark' ? '#0A1220' : '#1565b8');
       actualizarEtiqueta();
     });
   })();
@@ -56,7 +56,7 @@ import Icon from './Icon.astro';
     cursor: pointer;
     transition: color var(--fast) var(--ease), border-color var(--fast) var(--ease);
   }
-  .toggle:hover { color: var(--cobalt); border-color: var(--cobalt); }
+  .toggle:hover { color: var(--brand-mark); border-color: var(--brand-mark); }
 
   /* `:root` es <html>, fuera del árbol que renderiza este componente:
      el ámbito de Astro no llega ahí, así que la parte que apunta a

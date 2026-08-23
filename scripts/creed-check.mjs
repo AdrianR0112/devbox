@@ -1,6 +1,6 @@
 /**
  * Comprueba el par misión/visión: contraste en los cuatro estados de
- * color y que el campo cobalto siga siendo uno solo al conmutar.
+ * color y que el campo de marca siga siendo uno solo al conmutar.
  *
  *   node scripts/creed-check.mjs <puerto-cdp> <puerto-sitio>
  */
@@ -52,7 +52,7 @@ const CONTRASTE = String.raw`(() => {
   return out;
 })()`;
 
-const COBALTOS = `[...document.querySelectorAll('.creed__card')].filter(c => getComputedStyle(c).backgroundColor.replace(/\\s/g,'') === 'rgb(26,26,240)').length`;
+const COBALTOS = `[...document.querySelectorAll('.creed__card')].filter(c => getComputedStyle(c).backgroundColor.replace(/\\s/g,'') === 'rgb(21,101,184)').length`;
 
 await s('Page.enable');
 await s('Runtime.enable');

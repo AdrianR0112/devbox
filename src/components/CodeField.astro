@@ -1,6 +1,6 @@
 ---
 /**
- * Cajón de cajas de código en el panel cobalto de la portada.
+ * Cajón de cajas de código en el panel de marca de la portada.
  *
  * Las cajas caen al cargar, se apilan unas sobre otras y se pueden
  * arrastrar; al soltarlas vuelven a caer y el montón se recoloca.
@@ -120,7 +120,7 @@ const svgs = {
     position: absolute;
     inset: var(--inset);
     overflow: hidden;
-    border: 1px solid color-mix(in srgb, var(--on-cobalt) 32%, transparent);
+    border: 1px solid color-mix(in srgb, var(--on-brand) 32%, transparent);
     border-radius: var(--r-md);
     /* Ni `overflow: hidden` ni `clip-path` recortan el *pintado* de un
        descendiente al que el compositor ha promovido por animarle el
@@ -148,9 +148,9 @@ const svgs = {
     place-items: center;
     padding: calc(var(--g) * var(--gs) * 0.42) calc(var(--g) * var(--gs) * 0.62);
     border-radius: var(--r-sm);
-    background: color-mix(in srgb, var(--on-cobalt) 12%, transparent);
-    border: 1px solid color-mix(in srgb, var(--on-cobalt) 28%, transparent);
-    color: var(--on-cobalt);
+    background: color-mix(in srgb, var(--on-brand) 12%, transparent);
+    border: 1px solid color-mix(in srgb, var(--on-brand) 28%, transparent);
+    color: var(--on-brand);
 
     font-family: var(--font-code);
     font-size: calc(var(--g) * var(--gs));
@@ -189,12 +189,13 @@ const svgs = {
   }
 
   /* Al pasar por encima o al agarrarla, la caja invierte a blanco sólido
-     con la marca en cobalto: el mismo par que usa el resto del sitio. */
+     con la marca en el azul de campo: el mismo par que usa el resto
+     del sitio. */
   .field.is-live .box:hover,
   .field.is-live .box.is-held {
-    background: var(--on-cobalt);
-    border-color: var(--on-cobalt);
-    color: var(--cobalt);
+    background: var(--on-brand);
+    border-color: var(--on-brand);
+    color: var(--brand);
   }
   .field.is-live .box.is-held { cursor: grabbing; }
 

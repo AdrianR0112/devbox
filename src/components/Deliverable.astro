@@ -89,7 +89,11 @@ const { entregable, compact = false } = Astro.props;
     background: color-mix(in srgb, var(--on-ink) 12%, transparent);
     transition: background var(--fast) var(--ease);
   }
-  a.deliverable:hover .deliverable__icon { background: var(--cobalt); }
+  /* El icono hereda --on-ink del enlace, que en oscuro es la propia
+     tinta: sobre el campo --brand (fijo en los dos temas) hay que
+     fijar --on-brand explícito o el icono se volvería casi invisible
+     en oscuro. */
+  a.deliverable:hover .deliverable__icon { background: var(--brand); color: var(--on-brand); }
 
   .deliverable--empty {
     background: transparent;

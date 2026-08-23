@@ -1,21 +1,41 @@
-/* DevBox — tokens. Fuente normativa: DESIGN.md */
+/* DevNova — tokens. Fuente normativa: DESIGN.md */
 
 :root {
   /* ---- Color ---- */
-  --cobalt: #1A1AF0;
-  --cobalt-deep: #1414C4;      /* estado pressed, derivado */
-  --cobalt-quiet: #3A3FC4;     /* cobalto desaturado para código */
-  --ink: #111214;
-  --ink-soft: #232529;         /* hover sobre tinta */
-  --paper: #F1F1EF;
+  /* El acento se parte en dos roles porque ningún azul del logotipo
+     puede cumplir los dos trabajos que hacía el cobalto anterior a la
+     vez: --brand es el CAMPO (superficie grande que lleva texto
+     blanco encima — paneles, chips activos, selección); --brand-mark
+     es la MARCA sobre la página (texto de enlace, filete, viñeta,
+     foco). En claro valen lo mismo; en oscuro --brand-mark salta al
+     cian del destello del logo porque el tono de campo, sobre papel
+     oscuro, no alcanza el contraste de texto. Ver DESIGN.md → Colors. */
+  --brand: #1565b8;
+  --brand-mark: #1565b8;
+  --brand-quiet: #2C6394;     /* brand desaturado para código */
+
+  /* Degradado propio del logotipo aportado: la mitad "Nova" del
+     wordmark y el destello del icono. Va del cian al violeta en
+     diagonal —la misma dirección que trazan las letras del wordmark
+     original—, pasando por el azul medio. Fijo en los dos temas: los
+     tres tonos ya tienen contraste de sobra sobre papel y sobre
+     tinta. "Dev" no necesita token propio porque usa --ink, igual que
+     el trazo de la "D" del icono (ver Logo.astro). */
+  --brand-nova-from: #2ec2ed;
+  --brand-nova-mid: #4993da;
+  --brand-nova-to: #6873ca;
+
+  --ink: #0c1b31;
+  --ink-soft: #16294a;         /* hover sobre tinta */
+  --paper: #F1F4F6;
   --card: #FFFFFF;
-  --muted: #5C5F66;
-  --muted-deep: #3F434A;
-  --hairline: #DCDCD8;
+  --muted: #5a6472;
+  --muted-deep: #3A4657;
+  --hairline: #D7DDE3;
   --on-ink: #FFFFFF;
-  --on-ink-muted: #9BA0A8;
-  --on-cobalt: #FFFFFF;
-  --on-cobalt-muted: #C7C7FB;
+  --on-ink-muted: #9BA6B8;
+  --on-brand: #FFFFFF;
+  --on-brand-muted: #D6E9F8;
   --invert: var(--ink);         /* superficie invertida: el objeto más pesado */
   --invert-hover: var(--ink-soft);
 
@@ -68,25 +88,28 @@
    ThemeToggle escribe `data-theme="dark"` sobre <html>, y esa elección
    es la única puerta al oscuro.
 
-   El cobalto no se apaga: es la marca y ya funciona sobre fondo
-   oscuro. `--ink`/`--paper`/`--card` invierten de valor porque son
-   los papeles de texto y de superficie de la página. `--invert`
-   (ver arriba) es el papel aparte para el panel más pesado del
-   sistema —pie, entregable— y aquí se define con su propio valor en
-   vez de heredar de `--ink`, porque ese panel tiene que seguir siendo
-   claro sobre una página que ahora es oscura. */
+   --brand (el campo) no se apaga ni cambia: sigue llevando blanco
+   encima con el mismo contraste en los dos temas. --brand-mark (la
+   marca sobre la página) sí cambia, al cian del logo, porque el tono
+   de campo pierde demasiado contraste como texto sobre papel oscuro.
+   `--ink`/`--paper`/`--card` invierten de valor porque son los
+   papeles de texto y de superficie de la página. `--invert` (ver
+   arriba) es el papel aparte para el panel más pesado del sistema
+   —pie, entregable— y aquí se define con su propio valor en vez de
+   heredar de `--ink`, porque ese panel tiene que seguir siendo claro
+   sobre una página que ahora es oscura. */
 :root[data-theme='dark'] {
-  --cobalt-deep: #3A3AFF;
-  --cobalt-quiet: #8E92FF;
-  --ink: #ECEDEF;
-  --ink-soft: #D6D8DC;
-  --paper: #0E0F11;
-  --card: #17191C;
-  --muted: #9BA0A8;
-  --muted-deep: #C2C6CC;
-  --hairline: #2A2D32;
-  --on-ink: #111214;
-  --on-ink-muted: #5C5F66;
-  --invert: #F1F1EF;
+  --brand-mark: #28b8eb;
+  --brand-quiet: #8FD5F2;
+  --ink: #E8EEF4;
+  --ink-soft: #D2DCE7;
+  --paper: #0A1220;
+  --card: #121D30;
+  --muted: #93A0B2;
+  --muted-deep: #C0CAD8;
+  --hairline: #25324A;
+  --on-ink: #0c1b31;
+  --on-ink-muted: #5a6472;
+  --invert: #F1F4F6;
   --invert-hover: #FFFFFF;
 }

@@ -38,13 +38,13 @@ ul, ol { list-style: none; padding: 0; }
    ningún sistema de diseño. Se tematiza desde la paleta. */
 
 ::selection {
-  background: var(--cobalt);
-  color: var(--on-cobalt);
+  background: var(--brand);
+  color: var(--on-brand);
 }
 
 :root {
-  caret-color: var(--cobalt);
-  accent-color: var(--cobalt);
+  caret-color: var(--brand-mark);
+  accent-color: var(--brand-mark);
   scrollbar-color: var(--hairline) transparent;
   scrollbar-width: thin;
 }
@@ -59,13 +59,19 @@ ul, ol { list-style: none; padding: 0; }
 ::-webkit-scrollbar-thumb:hover { background: var(--muted); }
 
 :focus-visible {
-  outline: 2px solid var(--cobalt);
+  outline: 2px solid var(--brand-mark);
   outline-offset: 3px;
   border-radius: var(--r-xs);
 }
-.on-dark :focus-visible,
-.on-cobalt :focus-visible {
+/* .on-dark vive sobre --invert, que sí se invierte con el tema, así
+   que su anillo se queda en --on-ink. .on-brand vive sobre --brand,
+   fijo en los dos temas, así que su anillo va a --on-brand y no a
+   --on-ink (que en oscuro es la propia tinta, casi invisible ahí). */
+.on-dark :focus-visible {
   outline-color: var(--on-ink);
+}
+.on-brand :focus-visible {
+  outline-color: var(--on-brand);
 }
 
 a {
@@ -143,7 +149,7 @@ h3 {
   position: absolute;
   left: 4px; top: 0.68em;
   width: 6px; height: 6px;
-  background: var(--cobalt);
+  background: var(--brand-mark);
   border-radius: var(--r-pill);
 }
 .prose ol { counter-reset: n; }
@@ -154,10 +160,10 @@ h3 {
   font-size: var(--t-small);
   font-weight: 700;
   font-variant-numeric: tabular-nums;
-  color: var(--cobalt);
+  color: var(--brand-mark);
 }
-.prose a { text-decoration-color: var(--cobalt); font-weight: 550; }
-.prose a:hover { color: var(--cobalt); }
+.prose a { text-decoration-color: var(--brand-mark); font-weight: 550; }
+.prose a:hover { color: var(--brand-mark); }
 .prose strong { font-weight: 700; }
 .prose img { border-radius: var(--r-sm); border: 1px solid var(--hairline); margin: var(--s-6) 0; }
 
@@ -255,8 +261,8 @@ h3 {
   position: absolute;
   left: var(--s-4); top: var(--s-4);
   z-index: 100;
-  background: var(--cobalt);
-  color: var(--on-cobalt);
+  background: var(--brand);
+  color: var(--on-brand);
   padding: var(--s-3) var(--s-4);
   border-radius: var(--r-sm);
   font-weight: 600;
@@ -273,14 +279,9 @@ h3 {
   border: 1px solid var(--hairline);
   border-radius: var(--r-md);
 }
-.module--ink {
-  background: var(--invert);
-  border-color: var(--invert);
-  color: var(--on-ink);
-}
-.module--cobalt {
-  background: var(--cobalt);
-  border-color: var(--cobalt);
-  color: var(--on-cobalt);
+.module--brand {
+  background: var(--brand);
+  border-color: var(--brand);
+  color: var(--on-brand);
 }
 .module--lg { border-radius: var(--r-lg); }

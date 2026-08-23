@@ -1,0 +1,26 @@
+<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <rect width="960" height="600" fill="#F1F4F6"/>
+  <g fill="none" stroke="#0c1b31" stroke-width="3">
+    <rect x="130" y="180" width="700" height="240" rx="10"/>
+    <line x1="130" y1="240" x2="830" y2="240"/>
+    <line x1="130" y1="300" x2="830" y2="300"/>
+    <line x1="130" y1="360" x2="830" y2="360"/>
+    <line x1="270" y1="180" x2="270" y2="420"/>
+    <line x1="430" y1="180" x2="430" y2="420"/>
+    <line x1="590" y1="180" x2="590" y2="420"/>
+    <line x1="710" y1="180" x2="710" y2="420"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#1565b8" text-anchor="middle">
+    <text x="200" y="215">matrícula</text>
+    <text x="350" y="215">estudiante</text>
+    <text x="510" y="215">curso 1</text>
+    <text x="650" y="215">curso 2</text>
+    <text x="770" y="215">curso 3</text>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="16" fill="#3A4657" text-anchor="middle">
+    <text x="200" y="275">1029</text><text x="350" y="275">A. Ruiz</text><text x="510" y="275">BD</text><text x="650" y="275">IHC</text><text x="770" y="275">—</text>
+    <text x="200" y="335">1030</text><text x="350" y="335">M. Cruz</text><text x="510" y="335">POO</text><text x="650" y="335">BD</text><text x="770" y="335">Redes</text>
+    <text x="200" y="395">1031</text><text x="350" y="395">L. Vega</text><text x="510" y="395">IHC</text><text x="650" y="395">—</text><text x="770" y="395">—</text>
+  </g>
+  <text x="480" y="470" font-family="Arial, sans-serif" font-size="20" font-weight="700" fill="#5a6472" text-anchor="middle">1FN: columnas repetidas, celdas vacías</text>
+</svg>

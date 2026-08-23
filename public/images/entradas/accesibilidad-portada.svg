@@ -1,0 +1,20 @@
+<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2ec2ed"/>
+      <stop offset="55%" stop-color="#4993da"/>
+      <stop offset="100%" stop-color="#6873ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-linecap="round" stroke-linejoin="round" opacity="0.94">
+    <rect x="310" y="170" width="340" height="270" rx="20" stroke-width="10"/>
+    <line x1="340" y1="222" x2="410" y2="222" stroke-width="8"/>
+    <rect x="340" y="238" width="280" height="38" rx="9" stroke-width="8"/>
+    <line x1="340" y1="308" x2="410" y2="308" stroke-width="8"/>
+    <rect x="340" y="324" width="280" height="38" rx="9" stroke-width="8"/>
+    <rect x="330" y="313" width="300" height="60" rx="14" stroke-width="6" stroke-dasharray="4 10"/>
+    <rect x="340" y="392" width="30" height="30" rx="7" stroke-width="8"/>
+    <polyline points="346,407 356,417 372,398" stroke-width="7"/>
+  </g>
+</svg>

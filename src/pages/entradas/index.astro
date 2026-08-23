@@ -20,11 +20,11 @@ const materias = [...new Set(todas.map((e) => e.data.materia))].sort();
 
 <Base
   title="Entradas"
-  description="Índice completo de deberes, talleres y proyectos del equipo DevBox, filtrable por tipo, materia y texto."
+  description="Índice completo de deberes, talleres y proyectos del equipo DevNova, filtrable por tipo, materia y texto."
 >
   <div class="container">
-    <!-- Único campo cobalto de esta vista -->
-    <header class="head module module--lg module--cobalt on-cobalt">
+    <!-- Único campo de marca de esta vista -->
+    <header class="head module module--lg module--brand on-brand">
       <h1>Entradas</h1>
       <p class="head__lead">
         Todo lo que el equipo ha entregado, ordenado de lo más reciente a lo más antiguo.
@@ -184,14 +184,14 @@ const materias = [...new Set(todas.map((e) => e.data.materia))].sort();
   .head h1 { max-width: 18ch; }
   .head__lead {
     max-width: 62ch;
-    color: var(--on-cobalt-muted);
+    color: var(--on-brand-muted);
     line-height: 1.55;
   }
   .head__total {
     font-size: var(--t-small);
     font-weight: 600;
     padding-top: var(--s-4);
-    border-top: 1px solid color-mix(in srgb, var(--on-cobalt) 30%, transparent);
+    border-top: 1px solid color-mix(in srgb, var(--on-brand) 30%, transparent);
   }
   .head__total span {
     font-size: var(--t-h2);
@@ -236,11 +236,11 @@ const materias = [...new Set(todas.map((e) => e.data.materia))].sort();
     transition: color var(--fast) var(--ease);
   }
   .chip[aria-pressed='true'] {
-    background: var(--cobalt);
-    border-color: var(--cobalt);
-    color: var(--on-cobalt);
+    background: var(--brand);
+    border-color: var(--brand);
+    color: var(--on-brand);
   }
-  .chip[aria-pressed='true'] .chip__n { color: var(--on-cobalt-muted); }
+  .chip[aria-pressed='true'] .chip__n { color: var(--on-brand-muted); }
 
   .controls { display: flex; flex-wrap: wrap; gap: var(--s-2); }
 
@@ -327,7 +327,9 @@ const materias = [...new Set(todas.map((e) => e.data.materia))].sort();
     cursor: pointer;
     transition: background var(--fast) var(--ease);
   }
-  .btn:hover { background: var(--cobalt); }
+  /* Hereda --on-ink, que en oscuro es la propia tinta: sobre el campo
+     --brand (fijo en los dos temas) hay que fijar --on-brand explícito. */
+  .btn:hover { background: var(--brand); color: var(--on-brand); }
 
   @media (max-width: 980px) {
     .grid { grid-template-columns: repeat(2, 1fr); }

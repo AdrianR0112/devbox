@@ -35,14 +35,14 @@ const vision = destacar(site.vision, site.visionEmphasis);
 
 <Base
   title="Nosotros"
-  description="El equipo detrás de DevBox: seis integrantes con roles definidos, más la misión y la visión que orientan su trabajo."
+  description="El equipo detrás de DevNova: seis integrantes con roles definidos, más la misión y la visión que orientan su trabajo."
 >
   <div class="container">
     <header class="intro">
       <div class="intro__main">
         <h1>Seis estudiantes trabajando como un equipo de desarrollo.</h1>
         <p class="intro__lead">
-          Cada integrante de DevBox sostiene un rol concreto —gestión, requisitos y calidad, diseño,
+          Cada integrante de DevNova sostiene un rol concreto —gestión, requisitos y calidad, diseño,
           frontend, backend y base de datos— y ese reparto es el que se refleja en cada entrega
           publicada en este sitio.
         </p>
@@ -86,7 +86,7 @@ const vision = destacar(site.vision, site.visionEmphasis);
         <p class="creed__text">{mision[0]}<b>{mision[1]}</b>{mision[2]}</p>
       </article>
 
-      <!-- El campo cobalto es uno solo y se pasa de un panel al otro
+      <!-- El campo de marca es uno solo y se pasa de un panel al otro
            según dónde esté el puntero: misión y visión son pares, no
            una principal y una secundaria. -->
       <article class="creed__card creed__card--vision module module--lg">
@@ -199,11 +199,11 @@ const vision = destacar(site.vision, site.visionEmphasis);
     text-decoration: none;
     transition: color var(--fast) var(--ease);
   }
-  .ficha__n:hover { color: var(--cobalt); }
+  .ficha__n:hover { color: var(--brand-mark); }
 
   /* ---- Misión y visión ----
-     El par comparte un único campo cobalto que se pasa de un panel al
-     otro con el puntero. Sigue habiendo exactamente un cobalto en la
+     El par comparte un único campo de marca que se pasa de un panel
+     al otro con el puntero. Sigue habiendo exactamente un campo en la
      vista en todo momento, y en reposo —táctil, teclado, movimiento
      reducido— manda la visión, como antes. */
   .creed {
@@ -231,17 +231,17 @@ const vision = destacar(site.vision, site.visionEmphasis);
   }
 
   .creed__card--vision {
-    --panel: var(--cobalt);
-    --tinta: var(--on-cobalt);
-    --tinta-tenue: var(--on-cobalt-muted);
+    --panel: var(--brand);
+    --tinta: var(--on-brand);
+    --tinta-tenue: var(--on-brand-muted);
   }
 
-  /* Al apuntar a la misión, el cobalto se muda a ella y la visión pasa
+  /* Al apuntar a la misión, el campo se muda a ella y la visión pasa
      a tinta. Un solo campo, nunca dos. */
   .creed:has(.creed__card--mision:hover) .creed__card--mision {
-    --panel: var(--cobalt);
-    --tinta: var(--on-cobalt);
-    --tinta-tenue: var(--on-cobalt-muted);
+    --panel: var(--brand);
+    --tinta: var(--on-brand);
+    --tinta-tenue: var(--on-brand-muted);
   }
   .creed:has(.creed__card--mision:hover) .creed__card--vision {
     --panel: var(--invert);

@@ -2,26 +2,26 @@ import { defineConfig } from 'astro/config';
 
 /**
  * Tema de resaltado propio, derivado de la paleta de DESIGN.md
- * (neutros + cobalto). No se importa un tema genérico: el código
+ * (neutros + azul de marca). No se importa un tema genérico: el código
  * es contenido evaluable y debe leerse dentro del sistema.
  */
-const devbox = {
-  name: 'devbox',
+const devnova = {
+  name: 'devnova',
   type: 'light',
   colors: {
-    'editor.background': '#F1F1EF',
-    'editor.foreground': '#111214',
+    'editor.background': '#F1F4F6',
+    'editor.foreground': '#0c1b31',
   },
   settings: [
-    { scope: ['comment', 'punctuation.definition.comment'], settings: { foreground: '#676D76', fontStyle: 'italic' } },
-    { scope: ['keyword', 'storage', 'storage.type', 'keyword.control', 'variable.language'], settings: { foreground: '#1A1AF0', fontStyle: 'bold' } },
-    { scope: ['string', 'string.quoted', 'punctuation.definition.string'], settings: { foreground: '#3A3FC4' } },
-    { scope: ['constant.numeric', 'constant.language', 'constant.character'], settings: { foreground: '#3F434A' } },
-    { scope: ['entity.name.function', 'support.function', 'meta.function-call'], settings: { foreground: '#111214', fontStyle: 'bold' } },
-    { scope: ['entity.name.tag', 'entity.name.type', 'support.class'], settings: { foreground: '#1A1AF0' } },
-    { scope: ['entity.other.attribute-name'], settings: { foreground: '#3A3FC4' } },
-    { scope: ['punctuation', 'meta.brace', 'punctuation.separator'], settings: { foreground: '#5C5F66' } },
-    { scope: ['variable', 'variable.other', 'meta.object-literal.key'], settings: { foreground: '#111214' } },
+    { scope: ['comment', 'punctuation.definition.comment'], settings: { foreground: '#626D7B', fontStyle: 'italic' } },
+    { scope: ['keyword', 'storage', 'storage.type', 'keyword.control', 'variable.language'], settings: { foreground: '#1565b8', fontStyle: 'bold' } },
+    { scope: ['string', 'string.quoted', 'punctuation.definition.string'], settings: { foreground: '#2C6394' } },
+    { scope: ['constant.numeric', 'constant.language', 'constant.character'], settings: { foreground: '#3A4657' } },
+    { scope: ['entity.name.function', 'support.function', 'meta.function-call'], settings: { foreground: '#0c1b31', fontStyle: 'bold' } },
+    { scope: ['entity.name.tag', 'entity.name.type', 'support.class'], settings: { foreground: '#1565b8' } },
+    { scope: ['entity.other.attribute-name'], settings: { foreground: '#2C6394' } },
+    { scope: ['punctuation', 'meta.brace', 'punctuation.separator'], settings: { foreground: '#5a6472' } },
+    { scope: ['variable', 'variable.other', 'meta.object-literal.key'], settings: { foreground: '#0c1b31' } },
   ],
 };
 
@@ -33,23 +33,23 @@ const devbox = {
  * decide cuál se pinta según `data-theme`, que solo vale 'dark' tras
  * la elección explícita del botón de tema (el claro es el defecto).
  */
-const devboxOscuro = {
-  name: 'devbox-oscuro',
+const devnovaOscuro = {
+  name: 'devnova-oscuro',
   type: 'dark',
   colors: {
-    'editor.background': '#0E0F11',
-    'editor.foreground': '#ECEDEF',
+    'editor.background': '#0A1220',
+    'editor.foreground': '#E8EEF4',
   },
   settings: [
-    { scope: ['comment', 'punctuation.definition.comment'], settings: { foreground: '#7C838C', fontStyle: 'italic' } },
-    { scope: ['keyword', 'storage', 'storage.type', 'keyword.control', 'variable.language'], settings: { foreground: '#8E92FF', fontStyle: 'bold' } },
-    { scope: ['string', 'string.quoted', 'punctuation.definition.string'], settings: { foreground: '#A9ADFF' } },
-    { scope: ['constant.numeric', 'constant.language', 'constant.character'], settings: { foreground: '#C2C6CC' } },
-    { scope: ['entity.name.function', 'support.function', 'meta.function-call'], settings: { foreground: '#ECEDEF', fontStyle: 'bold' } },
-    { scope: ['entity.name.tag', 'entity.name.type', 'support.class'], settings: { foreground: '#8E92FF' } },
-    { scope: ['entity.other.attribute-name'], settings: { foreground: '#A9ADFF' } },
-    { scope: ['punctuation', 'meta.brace', 'punctuation.separator'], settings: { foreground: '#9BA0A8' } },
-    { scope: ['variable', 'variable.other', 'meta.object-literal.key'], settings: { foreground: '#ECEDEF' } },
+    { scope: ['comment', 'punctuation.definition.comment'], settings: { foreground: '#7A8798', fontStyle: 'italic' } },
+    { scope: ['keyword', 'storage', 'storage.type', 'keyword.control', 'variable.language'], settings: { foreground: '#57C5F0', fontStyle: 'bold' } },
+    { scope: ['string', 'string.quoted', 'punctuation.definition.string'], settings: { foreground: '#8FD5F2' } },
+    { scope: ['constant.numeric', 'constant.language', 'constant.character'], settings: { foreground: '#C0CAD8' } },
+    { scope: ['entity.name.function', 'support.function', 'meta.function-call'], settings: { foreground: '#E8EEF4', fontStyle: 'bold' } },
+    { scope: ['entity.name.tag', 'entity.name.type', 'support.class'], settings: { foreground: '#57C5F0' } },
+    { scope: ['entity.other.attribute-name'], settings: { foreground: '#8FD5F2' } },
+    { scope: ['punctuation', 'meta.brace', 'punctuation.separator'], settings: { foreground: '#93A0B2' } },
+    { scope: ['variable', 'variable.other', 'meta.object-literal.key'], settings: { foreground: '#E8EEF4' } },
   ],
 };
 
@@ -83,11 +83,11 @@ function envolverTablas() {
 }
 
 export default defineConfig({
-  site: 'https://devbox.pages.dev',
+  site: 'https://devnova.pages.dev',
   markdown: {
     rehypePlugins: [envolverTablas],
     shikiConfig: {
-      themes: { light: devbox, dark: devboxOscuro },
+      themes: { light: devnova, dark: devnovaOscuro },
       defaultColor: false,
       wrap: false,
     },

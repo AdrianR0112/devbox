@@ -102,7 +102,7 @@ for (const [nombre, ruta, ancho, dsf] of objetivos) {
   await evaluar('document.fonts.ready.then(() => new Promise(r => requestAnimationFrame(() => setTimeout(r, 350)))).then(() => 1)');
 
   // Identidad: en esta máquina conviven varios proyectos llamados
-  // DevBox y los puertos se pisan. Sin esta comprobación se capturaría
+  // DevNova y los puertos se pisan. Sin esta comprobación se capturaría
   // otro sitio sin que nada avisara.
   const identidad = await evaluar(`(() => {
     const html = document.documentElement.outerHTML;

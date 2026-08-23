@@ -3,9 +3,9 @@ import Base from '../layouts/Base.astro';
 import Icon from '../components/Icon.astro';
 ---
 
-<Base title="Página no encontrada" description="La dirección solicitada no existe en DevBox.">
+<Base title="Página no encontrada" description="La dirección solicitada no existe en DevNova.">
   <div class="container wrap">
-    <div class="module module--lg module--cobalt on-cobalt panel">
+    <div class="module module--lg module--brand on-brand panel">
       <p class="code display" aria-hidden="true">404</p>
       <div>
         <h1>Esa dirección no existe</h1>
@@ -34,7 +34,7 @@ import Icon from '../components/Icon.astro';
   .lead {
     margin-top: var(--s-3);
     max-width: 52ch;
-    color: var(--on-cobalt-muted);
+    color: var(--on-brand-muted);
     line-height: 1.55;
   }
   .cta {
@@ -52,13 +52,13 @@ import Icon from '../components/Icon.astro';
     inline-size: 40px;
     block-size: 40px;
     border-radius: var(--r-pill);
-    border: 1px solid var(--on-cobalt);
+    border: 1px solid var(--on-brand);
     transition: background var(--base) var(--ease), color var(--base) var(--ease),
       transform var(--base) var(--ease);
   }
   .cta:hover .cta__icon {
-    background: var(--on-cobalt);
-    color: var(--cobalt);
+    background: var(--on-brand);
+    color: var(--brand);
     transform: translateX(3px);
   }
   @media (max-width: 640px) {

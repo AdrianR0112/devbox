@@ -6,6 +6,9 @@ fecha: 2026-05-08
 autores: ["Steveen Paredes", "Kevin Peñafiel", "Erick Agilar", "Adrian Romero", "Steeven Toala", "Gabriel Llerena"]
 resumen: "Medición empírica de burbuja, mezcla y rápido sobre entradas de 10² a 10⁶ elementos, contrastada con la cota teórica de cada uno."
 tecnologias: ["Python", "matplotlib"]
+portada:
+  src: "/images/entradas/complejidad-portada.svg"
+  alt: "Tres curvas de crecimiento ascendente sobre un eje, representando complejidad lineal, linearítmica y cuadrática."
 placeholder: true
 ---
 

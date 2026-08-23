@@ -25,6 +25,21 @@ const autores = d.autores.join(' · ');
   data-materia={d.materia}
   data-buscar={`${d.titulo} ${d.materia} ${autores} ${d.tecnologias.join(' ')}`.toLowerCase()}
 >
+  {
+    d.portada && (
+      <div class="card__cover">
+        <img
+          src={d.portada.src}
+          alt=""
+          loading="lazy"
+          decoding="async"
+          onerror="this.closest('.card__cover')?.remove()"
+        />
+        {d.placeholder && <span class="card__cover-flag">Contenido de ejemplo</span>}
+      </div>
+    )
+  }
+
   <header class="card__head">
     <time class="badge tabular" datetime={iso}>{fecha}</time>
     <Tag variant="tipo">{d.tipo}</Tag>
@@ -63,7 +78,7 @@ const autores = d.autores.join(' · ');
     <Deliverable entregable={d.entregable} compact />
   </div>
 
-  {d.placeholder && <p class="card__flag">Contenido de ejemplo</p>}
+  {!d.portada && d.placeholder && <p class="card__flag">Contenido de ejemplo</p>}
 </article>
 
 <style>
@@ -76,7 +91,37 @@ const autores = d.autores.join(' · ');
     transition: border-color var(--base) var(--ease);
   }
   .card:hover { border-color: var(--muted); }
-  .card:focus-within { border-color: var(--cobalt); }
+  .card:focus-within { border-color: var(--brand-mark); }
+
+  /* Sangra a los cuatro bordes salvo el inferior, que deja el respiro
+     de --s-4 antes de la cabecera: el radio superior repite el del
+     módulo (--r-md) porque la imagen sigue siendo parte de la misma
+     hoja, no un panel aparte. */
+  .card__cover {
+    position: relative;
+    margin: calc(var(--s-4) * -1) calc(var(--s-4) * -1) var(--s-4);
+    border-radius: var(--r-md) var(--r-md) 0 0;
+    overflow: hidden;
+    background: var(--paper);
+  }
+  .card__cover img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 10;
+    object-fit: cover;
+  }
+  .card__cover-flag {
+    position: absolute;
+    left: var(--s-3);
+    bottom: var(--s-3);
+    padding: 2px var(--s-2);
+    border-radius: var(--r-pill);
+    border: 1px dashed var(--hairline);
+    background: var(--card);
+    font-size: var(--t-label);
+    font-weight: 600;
+    color: var(--muted);
+  }
 
   .card__head {
     display: flex;
@@ -117,7 +162,7 @@ const autores = d.autores.join(' · ');
     color: var(--muted);
     transition: transform var(--base) var(--ease), color var(--base) var(--ease);
   }
-  .card:hover .card__arrow { transform: translate(2px, -2px); color: var(--cobalt); }
+  .card:hover .card__arrow { transform: translate(2px, -2px); color: var(--brand-mark); }
 
   .card__summary {
     font-size: var(--t-small);

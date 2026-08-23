@@ -16,9 +16,9 @@ const secciones = [
     <div class="foot__card">
       <div class="foot__cols">
         <div class="foot__col foot__col--brand">
-          <a class="foot__mark" href="/" aria-label="DevBox — inicio">
-            <span class="foot__glyph" aria-hidden="true"><Logo size={30} /></span>
-            <span class="foot__name">DevBox</span>
+          <a class="foot__mark" href="/" aria-label="DevNova — inicio">
+            <span class="foot__glyph" aria-hidden="true"><Logo size={32} /></span>
+            <span class="foot__name">Dev<span class="foot__name--nova">Nova</span></span>
           </a>
           <p class="foot__slogan">{site.tagline}</p>
         </div>
@@ -101,11 +101,22 @@ const secciones = [
     display: flex;
     transition: transform var(--base) var(--ease);
   }
+  /* Mismo ajuste que la barra: el destello sobre la "D" deja aire en la
+     parte alta del viewBox, así que se sube el SVG para igualar el
+     centro de la "D" con el del wordmark en vez del centro de la caja
+     entera. Ver el comentario gemelo en SiteNav.astro. */
+  .foot__glyph :global(svg) { transform: translateY(-3.9px); }
   .foot__mark:hover .foot__glyph { transform: rotate(-8deg); }
   .foot__name {
     font-weight: 700;
-    font-size: 1.0625rem;
+    font-size: var(--t-h2);
     letter-spacing: -0.02em;
+  }
+  .foot__name--nova {
+    background: linear-gradient(45deg, var(--brand-nova-from), var(--brand-nova-mid), var(--brand-nova-to));
+    background-clip: text;
+    -webkit-background-clip: text;
+    color: transparent;
   }
   .foot__slogan {
     margin-top: var(--s-3);
@@ -134,7 +145,7 @@ const secciones = [
     color: var(--foot-fg);
     transition: color var(--fast) var(--ease);
   }
-  .foot__list a:hover { color: var(--cobalt); }
+  .foot__list a:hover { color: var(--brand-mark); }
 
   .foot__team {
     display: grid;

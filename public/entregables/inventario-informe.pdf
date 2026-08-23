@@ -12,13 +12,13 @@ endobj
 << /Type /Font /Subtype /Type1 /BaseFont /Helvetica /Encoding /WinAnsiEncoding >>
 endobj
 5 0 obj
-<< /Length 543 >>
+<< /Length 544 >>
 stream
 BT
 /F1 15 Tf
 60 780 Td
 20 TL
-(DevBox - entregable de marcador de posicion) Tj T*
+(DevNova - entregable de marcador de posicion) Tj T*
 () Tj T*
 (Sistema de inventario con roles y auditoria) Tj T*
 () Tj T*
@@ -43,5 +43,5 @@ xref
 trailer
 << /Size 6 /Root 1 0 R >>
 startxref
-931
+932
 %%EOF

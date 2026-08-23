@@ -6,6 +6,9 @@ fecha: 2026-04-30
 autores: ["Steveen Paredes", "Kevin Peñafiel", "Erick Agilar", "Adrian Romero", "Steeven Toala", "Gabriel Llerena"]
 resumen: "Servicio con siete recursos, autenticación por token de vida corta con refresco rotatorio, límite de peticiones por cliente y documentación OpenAPI generada del código."
 tecnologias: ["Node", "Fastify", "OpenAPI", "Redis"]
+portada:
+  src: "/images/entradas/api-rest-portada.svg"
+  alt: "Cuatro clientes conectados a una tarjeta de token con forma de cerradura, sobre el degradado de marca."
 entregable:
   etiqueta: "Documentación OpenAPI del servicio"
   url: "/entregables/api-rest-documentacion.pdf"

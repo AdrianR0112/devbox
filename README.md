@@ -1,4 +1,4 @@
-# DevBox
+# DevNova
 
 Archivo público de deberes, talleres y proyectos del equipo. Sitio estático en Astro: **no hay cuentas, no hay backend y no hay formulario de subida**. Publicar es añadir un archivo Markdown y hacer commit.
 

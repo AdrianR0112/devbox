@@ -6,6 +6,9 @@ fecha: 2026-05-22
 autores: ["Steveen Paredes", "Kevin Peñafiel", "Erick Agilar", "Adrian Romero", "Steeven Toala", "Gabriel Llerena"]
 resumen: "Auditoría de un formulario de registro con NVDA y navegación por teclado, y su corrección: etiquetas asociadas, errores anunciados y foco gestionado."
 tecnologias: ["HTML", "ARIA", "NVDA"]
+portada:
+  src: "/images/entradas/accesibilidad-portada.svg"
+  alt: "Formulario esquemático con dos campos y un anillo de foco punteado alrededor del segundo, sobre el degradado de marca."
 placeholder: true
 ---
 

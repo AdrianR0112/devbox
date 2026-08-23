@@ -20,7 +20,7 @@ Astro, sitio estático sin backend. El contenido se autoriza como archivos Markd
 
 ## Product Purpose
 
-DevBox es el sitio público donde un grupo de 6 estudiantes publica sus deberes, talleres y proyectos como entradas de blog, para que sean encontrados, revisados y descargados. Existe para que un trabajo entregado deje de vivir en un archivo suelto y pase a tener una URL estable, con su autoría, su fecha y su entregable adjunto.
+DevNova es el sitio público donde un grupo de 6 estudiantes publica sus deberes, talleres y proyectos como entradas de blog, para que sean encontrados, revisados y descargados. Existe para que un trabajo entregado deje de vivir en un archivo suelto y pase a tener una URL estable, con su autoría, su fecha y su entregable adjunto.
 
 Éxito = el profesor abre el sitio, encuentra la entrega buscada y accede al trabajo sin fricción; el grupo publica una entrada nueva haciendo commit de un archivo.
 
@@ -28,7 +28,7 @@ DevBox es el sitio público donde un grupo de 6 estudiantes publica sus deberes,
 
 No es una plataforma de entregas ni un LMS: no gestiona plazos, calificaciones ni cuentas. Es la bitácora pública del grupo, donde el repositorio es la fuente de verdad y cada entrega es un documento versionado y citable. Un blog genérico no distingue tipos de trabajo académico ni carga entregables; una plataforma de entregas no deja rastro público ni reutilizable.
 
-El grupo se presenta con lenguaje de equipo profesional —misión, visión, cargos definidos— y no como un conjunto de estudiantes entregando tareas sueltas. DevBox es, en consecuencia, a la vez el archivo evaluable del curso y la carta de presentación del equipo. Cuando ambas lecturas compiten, gana la evaluable.
+El grupo se presenta con lenguaje de equipo profesional —misión, visión, cargos definidos— y no como un conjunto de estudiantes entregando tareas sueltas. DevNova es, en consecuencia, a la vez el archivo evaluable del curso y la carta de presentación del equipo. Cuando ambas lecturas compiten, gana la evaluable.
 
 ## Operating Context
 
@@ -39,7 +39,7 @@ El grupo se presenta con lenguaje de equipo profesional —misión, visión, car
 
 **Rutas confirmadas (tres páginas):**
 
-1. **Home** — entrada al sitio; presenta DevBox y da acceso a lo más reciente.
+1. **Home** — entrada al sitio; presenta DevNova y da acceso a lo más reciente.
 2. **Entradas / Blog** — el índice completo de deberes, talleres y proyectos, con su filtrado. Cada entrada tiene además su propia página de detalle.
 3. **Nosotros** — los seis integrantes con nombre, fotografía y cargo, más la misión y la visión del equipo.
 
@@ -64,7 +64,7 @@ El grupo se presenta con lenguaje de equipo profesional —misión, visión, car
 
 ## Brand Commitments
 
-Nombre del producto: **DevBox**.
+Nombre del producto: **DevNova**.
 
 **Misión (texto vinculante, literal):** "Crear soluciones de software innovadoras y a la medida que impulsen la eficiencia y el crecimiento de nuestros clientes."
 
@@ -72,7 +72,7 @@ Nombre del producto: **DevBox**.
 
 Ambos textos los aportó el usuario y se reproducen sin reescribir. Fijan la voz del sitio: el equipo habla como empresa de desarrollo, no como grupo de estudiantes. Nótese que hablan de "clientes" y de posición regional; ninguna otra afirmación comercial (cartera de clientes, cifras, años de operación, servicios contratables) está confirmada y ninguna puede inventarse a partir de estas dos frases.
 
-No hay logotipo. El mundo visual está fijado en DESIGN.md a partir de una referencia gráfica aportada por el usuario.
+Logotipo aportado por el usuario (icono "D" con destello, más wordmark) a partir del cambio de nombre a DevNova. El mundo visual sigue fijado en DESIGN.md a partir de la referencia gráfica original.
 
 ## Evidence on Hand
 

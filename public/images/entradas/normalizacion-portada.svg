@@ -1,0 +1,30 @@
+<svg viewBox="0 0 960 600" xmlns="http://www.w3.org/2000/svg" role="img" aria-hidden="true">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="960" y2="600" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2ec2ed"/>
+      <stop offset="55%" stop-color="#4993da"/>
+      <stop offset="100%" stop-color="#6873ca"/>
+    </linearGradient>
+  </defs>
+  <rect width="960" height="600" fill="url(#bg)"/>
+  <g fill="none" stroke="#ffffff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" opacity="0.94">
+    <rect x="220" y="215" width="220" height="170" rx="12"/>
+    <line x1="220" y1="270" x2="440" y2="270"/>
+    <line x1="220" y1="325" x2="440" y2="325"/>
+    <line x1="293" y1="215" x2="293" y2="385"/>
+    <line x1="366" y1="215" x2="366" y2="385"/>
+
+    <line x1="470" y1="300" x2="560" y2="300" stroke-width="10"/>
+    <polyline points="536,278 560,300 536,322" stroke-width="10"/>
+
+    <rect x="600" y="215" width="160" height="80" rx="12"/>
+    <line x1="600" y1="255" x2="760" y2="255"/>
+    <line x1="680" y1="215" x2="680" y2="295"/>
+
+    <rect x="600" y="320" width="160" height="80" rx="12"/>
+    <line x1="600" y1="360" x2="760" y2="360"/>
+    <line x1="680" y1="320" x2="680" y2="400"/>
+
+    <line x1="680" y1="295" x2="680" y2="320" stroke-width="10"/>
+  </g>
+</svg>
