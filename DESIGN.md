@@ -1,413 +1,322 @@
 ---
 name: DevNova
-description: Bitácora académica modular — cuadrícula bento neutra atravesada por un único azul de marca, donde el entregable es el objeto más pesado de la página.
+description: Expediente académico explorable como una carpeta de proyecto editorial.
 colors:
-  brand: "#1565b8"
-  brand-mark: "#1565b8"
-  brand-quiet: "#2C6394"
-  ink: "#0c1b31"
-  ink-soft: "#16294a"
-  paper: "#F1F4F6"
-  card: "#FFFFFF"
-  muted: "#5a6472"
-  muted-deep: "#3A4657"
-  hairline: "#D7DDE3"
-  on-ink: "#FFFFFF"
-  on-ink-muted: "#9BA6B8"
-  on-brand: "#FFFFFF"
-  on-brand-muted: "#D6E9F8"
-  invert: "#0c1b31"
-  invert-hover: "#16294a"
-  brand-nova-from: "#2ec2ed"
-  brand-nova-mid: "#4993da"
-  brand-nova-to: "#6873ca"
+  canvas-cream: "#f7f3e8"
+  paper: "#fffcf4"
+  carbon: "#121419"
+  carbon-muted: "#51545a"
+  carbon-subtle: "#74777e"
+  line: "#c9c6bb"
+  line-strong: "#92959c"
+  electric-blue: "#155eef"
+  electric-blue-hover: "#0d47d9"
+  deep-blue: "#0b3dba"
+  active-cyan: "#28c7e8"
+  active-cyan-soft: "#cff6fc"
+  white: "#fff"
 typography:
   display:
-    fontFamily: "Archivo Variable, system-ui, sans-serif"
-    fontSize: "clamp(2.75rem, 9vw, 6rem)"
-    fontWeight: 900
-    lineHeight: 0.85
-    letterSpacing: "-0.03em"
-    fontVariation: "font-stretch: 125%"
-  wordmark:
-    fontFamily: "Archivo Variable, system-ui, sans-serif"
-    fontSize: "clamp(3.5rem, 11vw, 8.5rem)"
-    fontWeight: 900
-    lineHeight: 0.8
-    letterSpacing: "-0.03em"
-    fontVariation: "font-stretch: 125%"
-  h1:
-    fontFamily: "Archivo Variable, system-ui, -apple-system, Segoe UI, sans-serif"
-    fontSize: "clamp(1.875rem, 4vw, 2.75rem)"
-    fontWeight: 700
-    lineHeight: 1.08
-    letterSpacing: "-0.022em"
-  h2:
-    fontFamily: "Archivo Variable, system-ui, -apple-system, Segoe UI, sans-serif"
-    fontSize: "clamp(1.375rem, 2.4vw, 1.75rem)"
-    fontWeight: 700
-    lineHeight: 1.18
-    letterSpacing: "-0.015em"
-  h3:
-    fontFamily: "Archivo Variable, system-ui, -apple-system, Segoe UI, sans-serif"
-    fontSize: "1.0625rem"
-    fontWeight: 650
-    lineHeight: 1.3
-    letterSpacing: "-0.01em"
-  body:
-    fontFamily: "Archivo Variable, system-ui, -apple-system, Segoe UI, sans-serif"
-    fontSize: "1rem"
-    fontWeight: 400
-    lineHeight: 1.6
-  small:
-    fontFamily: "Archivo Variable, system-ui, -apple-system, Segoe UI, sans-serif"
-    fontSize: "0.8125rem"
-    fontWeight: 550
-    lineHeight: 1.55
-  label:
-    fontFamily: "Archivo Variable, system-ui, -apple-system, Segoe UI, sans-serif"
-    fontSize: "0.75rem"
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "clamp(5rem, 13.2vw, 11rem)"
     fontWeight: 600
-    letterSpacing: "0.07em"
-  code:
-    fontFamily: "JetBrains Mono Variable, ui-monospace, Cascadia Code, monospace"
-    fontSize: "0.8125rem"
+    lineHeight: 0.8
+    letterSpacing: "-0.04em"
+  page-title:
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "clamp(4.5rem, 11vw, 10rem)"
+    fontWeight: 600
+    lineHeight: 0.78
+    letterSpacing: "-0.07em"
+  detail-title:
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "clamp(3.5rem, 7.5vw, 7rem)"
+    fontWeight: 600
+    lineHeight: 0.9
+    letterSpacing: "-0.055em"
+  section-title:
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "clamp(2.25rem, 4.4vw, 4.75rem)"
+    fontWeight: 600
+    lineHeight: 0.94
+    letterSpacing: "-0.04em"
+  card-title:
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "clamp(1.3rem, 2vw, 1.75rem)"
+    fontWeight: 600
+    lineHeight: 1.08
+    letterSpacing: "-0.025em"
+  body:
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "17px"
     fontWeight: 400
     lineHeight: 1.65
+  reading:
+    fontFamily: "Space Grotesk, Arial, sans-serif"
+    fontSize: "1.0625rem"
+    fontWeight: 400
+    lineHeight: 1.72
+  meta:
+    fontFamily: "IBM Plex Mono, Consolas, monospace"
+    fontSize: "0.78rem"
+    fontWeight: 500
+    lineHeight: 1.45
+    letterSpacing: "0.01em"
+  label:
+    fontFamily: "IBM Plex Mono, Consolas, monospace"
+    fontSize: "0.72rem"
+    fontWeight: 600
+    lineHeight: 1
 rounded:
-  r-xs: "4px"
-  r-sm: "8px"
-  r-md: "14px"
-  r-lg: "20px"
-  r-pill: "999px"
+  code: "5px"
+  file: "7px"
+  compact: "8px"
+  control: "10px"
+  portrait: "14px"
+  window: "16px"
+  card: "20px"
+  folder: "30px"
+  pill: "999px"
 spacing:
-  s-1: "4px"
-  s-2: "8px"
-  s-3: "12px"
-  s-4: "16px"
-  s-6: "24px"
-  s-8: "32px"
-  s-12: "48px"
-  s-16: "64px"
-  s-24: "96px"
+  1: "4px"
+  2: "8px"
+  3: "12px"
+  4: "16px"
+  6: "24px"
+  8: "32px"
+  12: "48px"
+  16: "64px"
+  24: "96px"
+  32: "128px"
 components:
-  module:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.r-md}"
-    padding: "{spacing.s-4}"
-  module-ink:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.on-ink}"
-    rounded: "{rounded.r-md}"
-    padding: "{spacing.s-8}"
-  module-brand:
-    backgroundColor: "{colors.brand}"
-    textColor: "{colors.on-brand}"
-    rounded: "{rounded.r-lg}"
-    padding: "48px 32px"
-  deliverable:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.on-ink}"
-    rounded: "{rounded.r-sm}"
-    padding: "{spacing.s-4}"
-  deliverable-hover:
-    backgroundColor: "{colors.ink-soft}"
-    textColor: "{colors.on-ink}"
-  deliverable-compact:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.on-ink}"
-    rounded: "{rounded.r-sm}"
-    padding: "12px 12px 12px 16px"
-  deliverable-empty:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
-    rounded: "{rounded.r-sm}"
-    padding: "{spacing.s-4}"
-  pill:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
+  button-primary:
+    backgroundColor: "{colors.electric-blue}"
+    textColor: "{colors.white}"
     typography: "{typography.label}"
-    rounded: "{rounded.r-pill}"
+    rounded: "{rounded.control}"
+    padding: "12px 18px"
+    height: "48px"
+  button-paper:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.carbon}"
+    typography: "{typography.label}"
+    rounded: "{rounded.control}"
+    padding: "12px 18px"
+    height: "48px"
+  search-field:
+    backgroundColor: "{colors.paper}"
+    textColor: "{colors.carbon}"
+    rounded: "{rounded.control}"
     padding: "0 12px"
-    height: "26px"
-  pill-tipo:
-    backgroundColor: "transparent"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 12px"
-    height: "26px"
-  pill-tech:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
-    typography: "{typography.code}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 12px"
-    height: "26px"
-  chip:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.muted}"
-    rounded: "{rounded.r-pill}"
+    height: "46px"
+  nav-item-active:
+    backgroundColor: "{colors.active-cyan}"
+    textColor: "{colors.carbon}"
+    rounded: "{rounded.pill}"
     padding: "0 16px"
-    height: "36px"
-  chip-active:
-    backgroundColor: "{colors.brand}"
-    textColor: "{colors.on-brand}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 16px"
-    height: "36px"
-  input:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink}"
-    typography: "{typography.small}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 16px 0 36px"
-    height: "36px"
-  select:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink}"
-    typography: "{typography.small}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 34px 0 16px"
-    height: "36px"
-  btn:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.on-ink}"
-    typography: "{typography.small}"
-    rounded: "{rounded.r-sm}"
-    padding: "0 24px"
-    height: "40px"
-  btn-hover:
-    backgroundColor: "{colors.brand}"
-    textColor: "{colors.on-brand}"
-  tab:
-    backgroundColor: "transparent"
-    textColor: "{colors.muted}"
-    typography: "{typography.small}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 12px"
-    height: "34px"
-  tab-active:
-    backgroundColor: "{colors.card}"
-    textColor: "{colors.ink}"
-    rounded: "{rounded.r-pill}"
-    padding: "0 12px"
-    height: "34px"
-  avatar:
-    backgroundColor: "{colors.ink}"
-    textColor: "{colors.on-ink}"
-    rounded: "{rounded.r-md}"
-    size: "72px"
-  skip-link:
-    backgroundColor: "{colors.brand}"
-    textColor: "{colors.on-brand}"
-    rounded: "{rounded.r-sm}"
-    padding: "12px 16px"
+    height: "44px"
+  type-project:
+    backgroundColor: "{colors.carbon}"
+    textColor: "{colors.paper}"
+    typography: "{typography.label}"
+    rounded: "{rounded.control}"
+    padding: "5px 11px"
+    height: "32px"
+  type-workshop:
+    backgroundColor: "{colors.active-cyan}"
+    textColor: "{colors.carbon}"
+    typography: "{typography.label}"
+    rounded: "{rounded.control}"
+    padding: "5px 11px"
+    height: "32px"
 ---
 
-# DevNova — Sistema de diseño
+# Design System: DevNova
 
 ## Overview
 
-**Creative North Star: "El tablero de entregas"**
+**Creative North Star: "El archivo que compila"**
 
-DevNova es un archivo de trabajo académico que se lee como un tablero, no como un feed. Cada entrada es un módulo con bordes propios: tipo, autoría, fecha, materia y entregable viven dentro del mismo rectángulo, de modo que el profesor evalúa una entrada sin desplazarse a buscar su contexto. Lo que el sistema rechaza es la lista cronológica de blog —título, extracto, "leer más"— que obliga a abrir cada entrada para saber si era la que buscaba.
+DevNova convierte el expediente académico en una carpeta de proyecto explorable. La interfaz se siente como una mesa editorial de papel crema donde una carpeta azul eléctrico organiza entregas verificables; terminales carbón, rutas y fechas monoespaciadas explican qué contiene cada archivo y cómo comprobarlo. La expresividad pertenece a la escala y a la composición, no a la decoración.
 
-El mundo es una base neutra fría —papel gris azulado, tinta navy, blanco de tarjeta— atravesada por un único azul de marca saturado que aparece **una vez por vista, en campo grande**. La cuadrícula organiza; el peso tonal jerarquiza. La página es plana: no existe una sola sombra en el código, y la profundidad se construye con capa tonal, filete de 1px y densidad de color. El movimiento es funcional y corto (120–180 ms): confirma un estado, nunca presenta la página.
-
-La firma del sistema es el **bloque de entregable**: dentro de una tarjeta clara, el acceso al archivo es un rectángulo de tinta, el objeto más oscuro y pesado del módulo. Ese contraste se repite en el índice, en el detalle y en la tarjeta compacta, y tiene su propio estado vacío escrito ("Sin archivo adjunto") para las entradas que no adjuntan nada.
+La portada concentra el mundo completo: la palabra DevNova es monumental, la carpeta es el objeto dominante y la acción vive dentro de ella; una terminal a la izquierda y una ficha de publicación a la derecha completan la historia. En Entregas, detalle, Nosotros y 404, la misma gramática se vuelve más sobria para favorecer localización, fecha, participación y evidencia. Se rechazan tanto la cuadrícula de tarjetas genéricas como la consola monocroma que diluyen la metáfora de archivo.
 
 **Key Characteristics:**
 
-- Neutro frío + un solo azul de marca en superficie grande, nunca espolvoreado.
-- Plano por decisión: cero sombras, cero cristal decorativo.
-- Una superfamilia (Archivo Variable) en dos posiciones de eje; JetBrains Mono solo por función.
-- Módulo de una sola profundidad: la región agrupa, la tarjeta es hoja.
-- El entregable es siempre el objeto más pesado de su módulo.
-- El tipo de trabajo se escribe, no se colorea.
+- Papel crema como mesa continua; nunca blanco puro a pantalla completa.
+- Carpeta azul eléctrico de silueta limpia como firma estructural.
+- Terminales carbón para contexto técnico y evidencia verificable.
+- Space Grotesk para la voz editorial e IBM Plex Mono para datos.
+- Asimetría controlada, con máximo dos piezas rotadas en un viewport.
+- Iconografía geométrica implementada con SVG o CSS, nunca con glifos tipográficos ni emoji.
+- Sin eyebrows decorativos: rutas, fechas y metadatos existen solo cuando aportan información real.
+
+**The Evidence-First Rule.** La jerarquía conduce desde identificación y publicación hacia evidencia o repositorio; ningún gesto gráfico puede desplazar esos datos.
 
 ## Colors
 
-Paleta neutra fría de cinco grises y una tinta, cruzada por un azul de marca derivado del logotipo, único color del sistema.
+La paleta normativa es breve y de alto contraste: crema editorial, carbón técnico, azul estructural y cian activo.
 
 ### Primary
 
-- **Azul de marca** (`brand` / `brand-mark`): el acento único, derivado del tono medio del logotipo aportado. Se parte en dos tokens porque un solo valor no puede a la vez llevar texto blanco encima y servir de texto legible sobre la página en los dos temas (ver Dark mode). `brand` es el **campo**: ocupa campos completos —panel del héroe en Inicio, cabecera de Entradas y de cada entrada, módulo de Visión en Nosotros, chip de filtro activo, selección de texto— y también hace de acento cuando se usa como texto sobre un blanco permanente (par invertido). `brand-mark` es la **marca sobre la página**: anillo de foco (`outline: 2px`, `outline-offset: 3px`), caret y `accent-color`, viñeta y numeración de `.prose`, la pestaña activa de la barra de navegación y todos los estados hover de texto. En claro valen lo mismo; solo se separan en oscuro.
-- **Azul sordo** (`brand-quiet`): azul de marca desaturado reservado al resaltado de sintaxis (cadenas y nombres de atributo). Existe para que el código se lea dentro del sistema sin traer un segundo azul vibrante a la página.
+- **Electric Blue:** construye la carpeta, las acciones primarias y las barras estructurales.
+- **Electric Blue Hover:** oscurece exclusivamente la acción primaria en hover.
+- **Deep Blue:** crea profundidad detrás de la carpeta y sus pestañas.
+
+### Secondary
+
+- **Active Cyan:** señala selección, actividad, conexiones y foco sobre superficies oscuras.
+- **Active Cyan Soft:** sostiene selecciones suaves, avisos y fondos de iconos de archivo.
 
 ### Neutral
 
-- **Tinta** (`ink`): texto principal sobre claro y fondo de los objetos pesados: bloque de entregable, avatar, pie de sitio, botón sólido, módulo `--ink`. Es el navy del icono del logotipo (`Logo.astro` pinta la "D" con `currentColor`, así que hereda este mismo valor).
-- **Tinta suave** (`ink-soft`): único estado hover de una superficie de tinta.
-- **Papel** (`paper`): fondo de página y fondo de los chips de código en línea. Nunca es el fondo de una tarjeta.
-- **Blanco de tarjeta** (`card`): fondo de módulo. Flota más claro que el papel: ahí está toda la separación.
-- **Gris de apoyo** (`muted`): texto secundario sobre claro —fechas, conteos, metadatos, `dt` de fichas—, y color de borde en hover.
-- **Gris profundo** (`muted-deep`): constantes numéricas del resaltado de sintaxis.
-- **Filete** (`hairline`): borde de 1px de todo módulo, separador de secciones, pulgar de la barra de desplazamiento y color de subrayado por defecto de los enlaces.
-- **Blanco sobre tinta / sobre marca** (`on-ink`, `on-brand`) y sus apoyos **teñidos** (`on-ink-muted`, `on-brand-muted`): el texto secundario sobre superficie de color se tiñe de esa superficie, nunca se agrisa.
+- **Canvas Cream:** fondo global cálido.
+- **Paper:** hojas, controles claros y superficies de lectura.
+- **Carbon:** tinta principal, terminales, barras de repositorio y pie.
+- **Carbon Muted / Carbon Subtle:** metadatos secundarios; Subtle no se usa para cuerpo pequeño.
+- **Line / Line Strong:** divisores y contornos, respectivamente.
+- **White:** texto de alto contraste sobre azul o carbón.
 
-### Degradado del logotipo
+Los interiores oscuros usan tintas contextuales observadas entre `#777a81` y `#c9cbd1`, fondos `#0d0f12` y `#1a1d23`, y divisores `#34373e` / `#35383f`. Las superficies azules admiten tintas contextuales entre `#c9d9ff` y `#e5edff`; estas variantes permanecen locales porque ajustan contraste dentro de un material, no amplían la paleta semántica. Los bordes translúcidos blancos usan opacidades `0.38`, `0.55` y `0.72`.
 
-`brand-nova-from` → `brand-nova-mid` → `brand-nova-to`: el degradado cian→azul→violeta del destello del icono y de la mitad "Nova" del wordmark (`linear-gradient(45deg, ...)`, `background-clip: text`). Vive aparte de `brand`/`brand-mark` porque es arte de marca fijo, no un rol del sistema tonal — no invierte con el tema.
+**The Blue Builds, Cyan Activates Rule.** El azul define estructura y acción; el cian comunica actividad o relación. No se intercambian por variedad.
 
-### Named Rules
-
-**La Regla del Campo Único.** El azul de marca aparece **una sola vez por vista y siempre como superficie grande**, más los estados funcionales (filtro activo, foco, selección, y la pestaña activa de la barra de navegación). Tres cosas azules en pantalla equivalen a ninguna destacada.
-
-**La Regla del Apoyo Teñido.** Sobre tinta se usa `on-ink-muted`; sobre el campo de marca, `on-brand-muted`. `muted` es exclusivo de superficies claras.
-
-**La Regla del Tipo Escrito.** Deber, Taller y Proyecto se distinguen por etiqueta escrita, jamás por color. Tres colores de categoría convertirían el acento único en una paleta y se romperían con la cuarta categoría.
-
-### Dark mode
-
-El claro es el punto de partida incondicional: el sitio no sigue la preferencia del sistema operativo. Se alterna con el botón de la barra, y esa elección se guarda y persiste entre visitas. `ink`, `paper`, `card`, `muted`, `muted-deep` y `hairline` invierten de valor: la página oscurece y el texto aclara, exactamente el mismo papel que cumplen en claro.
-
-**El campo no se apaga; la marca sí cambia de tono.** `brand` (la superficie grande) es fijo en los dos temas: un campo de `#1565b8` ya funciona sobre fondo oscuro sin perder lectura ni intensidad. Pero `brand-mark` —el mismo azul usado como *texto* sobre la página— pierde demasiado contraste sobre papel oscuro, así que en oscuro salta al cian del destello del logotipo (`#28b8eb`). Apagar el campo diluiría el acento único que sostiene la Regla del Campo Único; no separar la marca del campo dejaría los enlaces y el foco casi ilegibles en oscuro.
-
-**Un papel se separa de `ink`.** Hasta ahora `ink` cumplía dos funciones a la vez: color de texto y fondo de los objetos pesados (entregable, avatar, pie). Al invertir el valor de `ink` para que sirva de texto sobre página oscura, esas superficies pesadas necesitan seguir siendo *superficie*, no texto — así que pasan a un token aparte, `invert` (con su hover `invert-hover`), que en oscuro vale lo que `ink` valía en claro. El entregable sigue siendo el objeto más pesado del módulo en ambos modos.
+**The Text-Plus-Shape Rule.** El tipo siempre incluye texto y una forma o icono; el color nunca carga el significado por sí solo.
 
 ## Typography
 
-**Display Font:** Archivo Variable (`wght` 900, `font-stretch: 125%`), con `system-ui` de reserva
-**Body Font:** Archivo Variable en ancho normal, con `system-ui`, `-apple-system`, `Segoe UI`
-**Label/Mono Font:** JetBrains Mono Variable, con `ui-monospace` y `Cascadia Code`
+**Display Font:** Space Grotesk (con Arial y sans-serif)
 
-**Character:** una sola superfamilia grotesca hace todo el trabajo cambiando de eje en vez de cambiar de fuente: en ancho normal es la voz de interfaz, legible y neutra; llevada a peso 900 y ancho 125% se convierte en la letra de identidad, gruesa y empaquetada. La distorsión es el eje `wdth` real de la variable, nunca un `transform: scaleX()`.
+**Body Font:** Space Grotesk (con Arial y sans-serif)
+
+**Label/Mono Font:** IBM Plex Mono (con Consolas y monospace)
+
+**Character:** Space Grotesk aporta una escala editorial geométrica y cercana; IBM Plex Mono convierte rutas, fechas y conteos en datos escaneables. La pareja evita tanto el futurismo genérico como el tono burocrático.
 
 ### Hierarchy
 
-- **Display** (`.display`, 900, `font-stretch: 125%`, mayúsculas, interlínea 0.85): solo identidad. Tres apariciones en todo el sitio.
-- **H1** (700, interlínea 1.08, `text-wrap: balance`): título de página y de entrada; se limita por medida (`max-width` de 15–22ch según la vista).
-- **H2** (700, interlínea 1.18): cabecera de sección dentro de la prosa y de las bandas de Inicio.
-- **H3** (650, 1.0625rem): título de tarjeta, nombre de integrante y subtítulos de prosa. El mismo cuerpo se reutiliza en los enlaces de acción destacados (CTA).
-- **Body** (400, 1rem, interlínea 1.6): texto general. La prosa de una entrada sube a 1.0625rem y se limita a `54ch` de Archivo, medidos en pantalla como ~70 caracteres reales.
-- **Small** (550–650, 0.8125rem): resúmenes, metadatos, navegación, controles, listas de pie.
-- **Label** (600, 0.75rem, `letter-spacing: 0.07em`, mayúsculas): rótulo de columna o de bloque —"Secciones", "Equipo", "Ficha", "Misión", dirección del paginador—. Rotula agrupaciones, nunca introduce un encabezado.
-- **Code** (JetBrains Mono, 0.8125rem, interlínea 1.65): bloques de código, código en línea (0.875em) y píldoras `pill--tech` (0.6875rem).
+- **Display** (600, fluido, interlínea 0.76): la marca monumental del Inicio; solo uno por vista.
+- **Page title** (600, fluido, interlínea 0.78): Entregas y Nosotros.
+- **Detail title** (600, fluido, interlínea 0.9): título de una entrega, limitado a unas 11 letras por línea visual.
+- **Section title** (600, fluido, interlínea 0.94): grandes cambios de capítulo.
+- **Card title** (600, fluido, interlínea 1.08): colecciones, contribuidores y tarjetas de navegación.
+- **Body** (400, 17px en escritorio y 16px en móvil, interlínea 1.65): interfaz y texto explicativo.
+- **Reading** (400, 1.0625rem, interlínea 1.72): Markdown en columna de máximo 68ch.
+- **Meta** (IBM Plex Mono 500, 0.78rem, interlínea 1.45): rutas, fechas y datos tabulares.
+- **Label** (IBM Plex Mono 600, 0.72rem): etiquetas de tipo y datos compactos.
 
-### Named Rules
+La implementación usa tamaños contextuales entre `0.6rem` y `0.9rem` para chrome técnico, controles y pies de evidencia; entre `1rem` y `1.25rem` para títulos compactos, resúmenes y entradillas; y displays fluidos específicos para lema, pie, 404 y piezas editoriales. Son ajustes ópticos locales sobre esta jerarquía, no familias tipográficas nuevas.
 
-**La Regla de la Letra Muda.** La cara display no toca nunca contenido que deba leerse. Sus únicas tres apariciones son la palabra del pie, el número del 404 y el lockup del héroe; en el pie va incluso `aria-hidden` y en contorno.
+**The One Display Rule.** Solo existe una masa Display por vista; los demás títulos bajan de escala para que el objeto principal siga siendo inequívoco.
 
-**La Regla de los Dos Techos.** El *texto* display comparte el token `--t-display` (`clamp(2.75rem, 9vw, 6rem)`). El **lockup de identidad** —marca de agua a sangre— no está sujeto a ese techo y se dimensiona por vista: `clamp(3.5rem, 11vw, 8.5rem)` en el héroe de Inicio, `clamp(3.5rem, 17vw, 11rem)` en el pie, `clamp(4rem, 15vw, 9rem)` en el 404. Limitar el lockup a 6rem habría entregado una versión tímida del mundo fijado por la referencia; la escala edge-to-edge es el gesto, y solo es admisible porque ese texto no transporta información.
-
-**La Regla de la Cifra Alineada.** `font-variant-numeric: tabular-nums` (`.tabular`) en toda fecha, conteo o cifra que pueda aparecer en columna.
-
-**La Regla de la Monoespaciada Ganada.** La mono se usa por función —código, ruta, etiqueta técnica— y nunca como disfraz de "técnico".
+**The Data Voice Rule.** Rutas, fechas y cifras comparables usan IBM Plex Mono y números tabulares; títulos y párrafos nunca adoptan la voz de terminal.
 
 ## Layout
 
-Contenedor de `1240px` con canal de `24px` (`.container`), ritmo espacial en base 4 (`4 · 8 · 12 · 16 · 24 · 32 · 48 · 64 · 96`): agrupación apretada dentro del módulo (`--s-1` a `--s-4`), separación generosa entre módulos y secciones (`--s-8` a `--s-16`), y `--s-24` como único respiro antes del pie.
+El contenedor mide como máximo 1280px y usa una canaleta fluida de `clamp(20px, 4vw, 56px)`. El ritmo estable nace de pasos de 4, 8, 12, 16, 24, 32, 48, 64, 96 y 128px. Las secciones usan 96px de respiración en escritorio y 72px en móvil; el texto de lectura nunca supera 68ch.
 
-- **Inicio: bento asimétrico**, el único lugar irregular del sitio. Héroe de `5fr 7fr` con la columna de materias y la flecha diagonal a la izquierda y el panel de marca a la derecha (`min-height: 460px`), con el lockup alineado a la derecha y una fila real —`.hero__bottom`, flex con `space-between`— que reúne el año y los conteos sobre el borde inferior del panel. Cierra con una invitación a conocer al equipo, el mismo patrón "enlace + disco de flecha" que el cierre de Nosotros.
-- **Índice de entradas: rejilla regular**, `repeat(3, 1fr)` con `gap: --s-4`. El bento asimétrico deja de componer cuando hay sesenta entradas; el índice se escanea.
-- **Detalle: dos columnas**, `minmax(0, 1fr) 340px` con `gap: --s-12`. El raíl derecho es `position: sticky` a `calc(60px + var(--s-6))` —la altura exacta de la barra adhesiva— y contiene ficha, entregable y enlaces: lo evaluable no exige desplazamiento. La columna de contenido usa `minmax(0, 1fr)` y no `1fr` para que un bloque de código largo no desborde el viewport.
-- **Navegación adhesiva** de 60px, `position: sticky`, fondo `paper` al 88% con `backdrop-filter: blur(10px)` y filete inferior. Es el único desenfoque del sistema y es funcional: mantiene legible la barra sobre el contenido que pasa por debajo.
-- **Puntos de ruptura reales: 980px, 640px y 560px.** A 980px las rejillas de 3 pasan a 2, el héroe y las dos columnas colapsan a una, el raíl se vuelve estático en dos columnas y los paneles bajan de `--s-12 --s-8` a `--s-8 --s-6`. A 640px todo queda a una columna y los controles del índice ocupan el ancho completo. A 560px (solo la barra) desaparecen la palabra de la marca y el contador.
-- **Densidad por acumulación:** el espaciado se juzga con el índice lleno al final del curso, no con tres entradas de ejemplo.
+Inicio compone una escena asimétrica estable: una carpeta central de hasta 850px presenta el `README.md` permanente del blog y de la materia; una terminal con métricas del repositorio y una ficha de la publicación destacada ocupan carriles laterales propios, con el lema debajo. El contenido principal de la apertura nunca depende de la entrada más reciente; las tarjetas laterales sí reflejan el estado actual del repositorio. Las piezas nunca invaden el contenido de la carpeta. A 1180px la carpeta ocupa la fila principal y las fichas pasan a una segunda fila de dos columnas; a 767px se conserva únicamente la ficha de publicación bajo la carpeta para reducir ruido y todo adopta una sola columna; a 420px desaparecen rotaciones y las acciones importantes ocupan todo el ancho. La lista de entregas conserva la lectura de archivo: archivo, fecha de publicación y acción.
+
+La segunda franja azul también es permanente: explica el propósito de DevNova y acompaña el texto con una ilustración propia del flujo análisis–diseño–código–pruebas–versionado–documentación. No reutiliza la portada de una entrada ni cambia cuando se publica un archivo nuevo; la cronología pertenece a Actividad reciente.
+
+**The One Dominant Mass Rule.** Cada viewport tiene una sola masa dominante; las demás piezas orientan o verifican, nunca compiten.
+
+**The Flow Before Overlap Rule.** La superposición pertenece al hero y a las hojas editoriales. Índices, lectura y móvil usan flujo normal y orden DOM lógico.
 
 ## Elevation & Depth
 
-**El sistema es plano. No hay una sola sombra en el código.** No es una omisión: es el invariante que sostiene la referencia fijada.
+El sistema es plano por defecto y usa profundidad solo cuando un objeto parece apoyado sobre la mesa. La carpeta y la ventana de evidencia reciben elevación flotante; terminales, fichas, hojas y menús reciben elevación de tarjeta. Divisores, listas y texto corrido permanecen planos. La ficha de metadatos de una entrada usa una sola señal exterior —sombra sin borde— para evitar el doble contorno.
 
-La profundidad se construye con tres recursos, en este orden:
+### Shadow Vocabulary
 
-1. **Capa tonal.** El papel gris hunde el fondo; la tarjeta blanca flota sobre él.
-2. **Filete de 1px** en `hairline`. Define el borde del módulo donde el contraste tonal no basta, y también las divisiones internas (`border-top` de metadatos, de secciones y de filas de materias).
-3. **Peso de color.** Un módulo de tinta pesa más que uno blanco; uno de marca pesa más que ambos. Sobre superficie oscura el mismo recurso se logra con `color-mix` del blanco al 12–30%, no con un gris nuevo.
+- **Float:** sombra ambiental amplia para carpeta y evidencia.
+- **Card:** sombra más corta para terminales, hojas, menús y ficha de metadatos.
+- **Collection:** sombra de dos capas, más definida, que separa las carpetas de colección —incluida la superficie crema de Deberes— del lienzo.
+- **Pressed:** sombra breve y local durante el estado activo de un botón.
 
-El estado no se comunica elevando: la tarjeta cambia el color de su borde (`hairline` → `muted` en hover, `brand-mark` en `:focus-within`), el entregable cambia de fondo, la flecha se desplaza 2px.
+El movimiento usa `cubic-bezier(0.22, 1, 0.36, 1)`: botones responden en 140ms, colecciones en 220ms y la escena inicial se asienta en 620–650ms. `prefers-reduced-motion` reduce animaciones y transiciones a un estado prácticamente instantáneo.
 
-### Named Rules
-
-**La Regla Sin Sombra.** Prohibidas las sombras difusas, las sombras duras sin desenfoque, los halos de color y el cristal esmerilado decorativo. El único `backdrop-filter` del sistema es el de la barra adhesiva y existe por legibilidad.
-
-**La Regla del Objeto Más Pesado.** En cualquier módulo que contenga un entregable, ese entregable es el elemento más oscuro. Prueba: si el profesor no encuentra la descarga en un segundo, el módulo falló.
+**The Physical Object Rule.** Solo carpeta, ventana, hoja, terminal, menú o control presionado proyectan sombra.
 
 ## Shapes
 
-Lenguaje de esquina generosa donde el radio codifica la escala del objeto: cuanto mayor el módulo, mayor el radio.
+La geometría combina rectángulos técnicos de 10px, ventanas de 16px, tarjetas de 20px y el cuerpo de carpeta de 30px. Las píldoras completas se reservan para la navegación principal y el scrollbar. Los iconos de archivo admiten radios pequeños de 7–10px y el código inline usa 5px. Círculos aparecen únicamente como señales, controles de ventana o nodos de icono.
 
-- **8px (`--r-sm`)**: bloque de entregable, botón sólido, bloques y chips de código, imágenes de prosa, enlaces del raíl.
-- **14px (`--r-md`)**: radio por defecto del sistema. Tarjeta de entrada, módulo estándar, avatar.
-- **20px (`--r-lg`)**: paneles grandes a sangre —héroe, cabeceras de marca, 404, módulos de credo—.
-- **999px (`--r-pill`)**: píldoras de clasificación, chips de filtro, campos de búsqueda y selector, pestañas de navegación, discos de icono.
+La carpeta principal se reconoce por su cuerpo azul de gran escala, su organización interna y tres pestañas superiores informativas —planificar, construir y verificar—. Las pestañas viven en flujo normal, comparten exactamente la misma altura y nunca quedan escondidas detrás del cuerpo. Planificar y construir forman un grupo a la izquierda con 8px de separación; verificar se ancla al extremo derecho. En móvil las tres regresan a columnas compactas equivalentes. Usan una progresión tonal azul con una separación reforzada aproximadamente un 20%: azul profundo oscurecido, azul profundo y azul eléctrico, siempre dentro de la paleta confirmada y sin introducir el contraste dominante del carbón o el cian. Sus textos monoespaciados conservan tamaño y peso secundarios para no competir con la ruta ni el título. Las colecciones conservan una pestaña CSS real como recurso secundario. Los estados pendientes usan borde discontinuo; los estados confirmados usan relleno. La iconografía usa SVG lineal de trazo 1.75px y terminales redondos; elementos puramente decorativos llevan `aria-hidden`.
 
-Los iconos son SVG de autoría propia (`Icon.astro`): rejilla de 24, un solo grosor de trazo (`stroke-width: 1.75`), remates y uniones redondos, `fill: none`, `currentColor`. Los iconos de acción viven dentro de discos circulares de 34–44px que invierten color en hover.
+**The Folder Silhouette Rule.** La carpeta principal se construye con una masa azul reconocible y contenido organizado; pegar un glifo de carpeta sobre una tarjeta no cuenta como la firma de DevNova.
 
-### Named Rules
-
-**La Regla de una Sola Profundidad.** Una región agrupa; una tarjeta es la hoja. Módulos dentro de módulos están prohibidos: si algo parece pedirlo, la región exterior pierde fondo y borde y se convierte en agrupación.
-
-**La Regla de la Píldora Clasificatoria.** La forma píldora está reservada a clasificar y filtrar (etiquetas, chips, pestañas, búsqueda). Un botón de acción no es una píldora: el botón sólido usa `--r-sm`.
-
-**La Regla del Trazo Único.** Ningún emoji ni glifo Unicode sustituye a un icono, y ningún icono entra con otro grosor que 1.75 sobre rejilla de 24.
+**The Single-Edge Rule.** Una superficie elevada usa borde o sombra según su función, no ambos como doble marco, salvo que el borde sea un divisor interno.
 
 ## Components
 
-### Módulo (`.module`)
+### Buttons
 
-La unidad del sistema. Fondo blanco, filete de 1px, radio 14px; variantes `--ink` y `--brand` (fondo y borde del mismo color, texto invertido) y `--lg` para el radio de 20px. Padding interno `--s-4` en tarjeta y `--s-8` en panel. Estado: solo cambia el color del borde.
+- **Shape:** control técnico de 10px, mínimo 48px de alto, padding 12px × 18px y borde de 2px.
+- **Primary:** azul eléctrico con texto blanco; oscurece en hover.
+- **Paper / Carbon:** invierten el material cuando viven sobre azul o carbón.
+- **Secondary / Clear line:** transparentes con contorno de alto contraste.
+- **Hover / Active / Focus:** suben 2px en hover, vuelven al plano al activar y muestran un contorno externo de 3px con offset de 4px.
 
-### Tarjeta de entrada (`EntryCard`)
+### Chips
 
-Columna flex de altura completa. Cabecera con la fecha en cifra tabular a la izquierda y la píldora de tipo a la derecha; título H3 cuyo enlace se expande con `::after { inset: 0 }` para que la tarjeta entera sea clicable manteniendo **un solo destino tabulable**; resumen recortado a tres líneas; ficha `dt`/`dd` sobre un filete superior; hasta cuatro etiquetas técnicas; y el entregable compacto anclado al pie con `margin-top: auto`. Hover: borde `muted` y la flecha diagonal se desplaza `translate(2px, -2px)` y se tiñe de la marca. Foco dentro: borde de marca. El contenido de ejemplo se marca con una banderola punteada sobre el borde superior.
+- **Type:** rectángulo de 10px con icono SVG y texto; Proyecto es carbón, Taller es cian y Deber es papel delineado.
+- **Technology:** cian compacto y monoespaciado; puede envolver, no se convierte en un arcoíris por tecnología.
 
-### Entregable (`Deliverable`) — componente firma
+### Cards / Containers
 
-Bloque de tinta, radio 8px, texto a la izquierda (etiqueta en 650 + formato en cifra tabular sobre `on-ink-muted`) y disco de 34px a la derecha con el icono de descarga sobre un blanco al 12%. Hover: fondo `ink-soft` y el disco pasa al campo de marca. Variante `--compact` para la tarjeta. **Estado vacío diseñado**, no ausencia: mismo rectángulo con fondo transparente, borde `1px dashed hairline`, texto `muted` y el par escrito "Sin archivo adjunto" / "El trabajo se consulta en esta página".
+- **Folder:** cuerpo azul con tres pestañas superiores alineadas y sombra Float; alberga contenido real y la acción principal.
+- **Terminal:** carbón, radio 16px, máximo una rotación leve y chrome técnico con tintas grises locales.
+- **Entry metadata sheet:** hoja de papel con cabecera carbón y sombra Card; agrupa fecha, participación, tecnologías y repositorio a la izquierda del texto.
+- **Contributor / neighbor:** papel, radio 20px, planos en reposo; el hover cambia de superficie cuando aplica.
+- **Entry cover:** imagen limpia 16:9, sin chrome técnico ni texto superpuesto; lidera el detalle y usa `object-fit: cover`.
+- **Code block:** superficie carbón de 16px con lenguaje, código desplazable y acción accesible para copiar.
 
-### Píldoras (`Tag`)
+### Inputs / Fields
 
-Altura 26px, borde de filete, texto de 0.75rem en 600, fondo transparente. `--tipo` sube a borde y texto de tinta con peso 650; `--tech` cambia a mono de 0.6875rem con `letter-spacing: 0`. Solo la variante enlazada tiene hover (texto tinta, borde `muted`).
+- **Style:** el buscador vive dentro de una barra repositorio carbón; el campo es papel, radio 10px, alto mínimo 46px e icono SVG de búsqueda.
+- **Focus:** usa el foco global azul o cian según el material; el input interno no dibuja un segundo contorno.
+- **Empty:** el estado sin resultados mantiene visibles búsqueda y filtros y ofrece limpiar.
 
-### Chips de filtro
+### Navigation
 
-Píldora de 36px sobre blanco de tarjeta con su conteo en un `span` propio. Activo (`aria-pressed="true"`): campo de marca pleno, texto blanco y conteo en `on-brand-muted`. Es la única pieza pequeña autorizada a llenarse del azul de marca, porque comunica el estado del índice.
+La marca se alinea a la izquierda con una carpeta SVG, nombre y ruta `/main`. El nav de escritorio es una cápsula carbón: enlaces inactivos grises y activo cian con `aria-current`. A 900px se reemplaza por un botón carbón y un menú desplegable de ancho controlado; Escape, clic exterior y cambio de ruta lo cierran.
 
-### Campos (búsqueda y selector)
+### File Row
 
-Altura 36px, forma píldora, fondo de tarjeta, filete de 1px, texto small en 500. La búsqueda mide 288px y lleva el icono de lupa a 12px del borde izquierdo; el selector lleva el chevron a la derecha con `appearance: none`. Hover: borde `muted`. Foco: el anillo global de marca a 2px con 3px de separación. A 640px ambos pasan a ancho completo.
+La fila completa es enlace. En escritorio muestra icono de archivo, título, tipo, participación del equipo, fecha de publicación y flecha; en móvil agrupa título y fecha en dos niveles. Hover cambia el papel y desplaza únicamente la flecha 4px. Los filtros eliminan filas que no coinciden y el recuento se anuncia con `aria-live`.
 
-### Botón sólido (`.btn`)
+### Repository Folder
 
-Rectángulo de tinta de 40px, radio 8px, texto small en 650, sin borde. Hover: fondo de marca. Aparece en el estado sin resultados ("Limpiar filtros"). Los demás llamados a la acción del sitio no son botones: son enlaces de 1.0625rem en 650 con un disco de icono de 36–40px que invierte color y se desplaza en hover.
+Es el componente de firma. Tres pestañas de igual altura presentan las etapas del flujo antes de un cuerpo azul limpio con ruta, tipo, título, resumen y acciones verificables. Las pestañas se mantienen dentro del ancho de la carpeta, no se superponen a su contenido y reducen discretamente su escala en móvil. En móvil el cuerpo se alarga y todo el contenido pasa a una columna.
 
-### Navegación (`SiteNav`)
+### Entry Detail
 
-Barra adhesiva de 60px, papel translúcido con desenfoque, filete inferior. Marca a la izquierda (glifo de 15px, igualado al alto de caja de "DevNova" para que icono y palabra midan lo mismo, + wordmark "Dev" en tinta + "Nova" en el degradado del logotipo); en hover el glifo rota y se tiñe del azul de marca. Pestañas píldora de 34px alineadas a la derecha: en reposo `muted`; hover teñido de marca (texto y fondo al 8%); activa (`aria-current="page"`) en campo de marca sólido con texto `on-brand` en 650 —el mismo tratamiento que el chip de filtro activo—. Interruptor de tema a la derecha. A 560px se oculta la palabra de la marca.
+El recorrido es apertura editorial, hoja lateral de metadatos a la izquierda, README en una columna de máximo 68ch a la derecha y navegación contigua. En la apertura, título y resumen forman una columna y la portada 16:9 ocupa la otra; bajo 900px se apilan sin perder jerarquía. En tablet y móvil la hoja pasa antes del texto y deja de ser fija. La portada no reutiliza el chrome de terminal y puede usar una ruta local bajo `/images/entradas/`, una URL HTTPS o un enlace público de Google Drive. Las muestras sin imagen real usan una única portada temporal claramente identificada; una entrada real sin `portada` y `portadaAlt` no compila. El cuerpo Markdown concentra títulos, subtítulos, listas, citas, tablas, imágenes y código; no existe galería estructurada. Las imágenes intercaladas aceptan la misma procedencia local, HTTPS o Drive, exigen texto alternativo y respetan el ancho de lectura. Las tablas anchas se contienen en una región desplazable propia, accesible con teclado y touch, de modo que nunca amplían la columna ni producen desplazamiento horizontal en la página.
 
-### Pie (`SiteFooter`)
+### Empty and Pending States
 
-Campo de tinta a sangre. La palabra "DevNova" se imprime en la cara display a `clamp(3.5rem, 17vw, 11rem)` **en contorno** —`color: transparent` con `-webkit-text-stroke: 1px` de blanco al 26%—, `aria-hidden` y `user-select: none`. Debajo, columnas auto-ajustables de mínimo 200px con rótulos en label mayúsculas y enlaces de 32px de altura mínima que viran a `on-brand-muted` en hover.
-
-### Avatar
-
-Cuadrado redondeado (radio 14px, 72px por defecto) de fondo tinta con las iniciales en 700 como **capa base**; la foto se pinta encima solo si es propia de esa persona, en escala de grises con contraste 1.06, y se retira sola con `onerror` dejando las iniciales. Nunca el icono de imagen rota del navegador.
+El borde discontinuo significa muestra, recurso pendiente o ausencia real. La UI declara el vacío con texto concreto y SVG/CSS; nunca inventa una captura, un repositorio, una identidad o una métrica para completar la composición.
 
 ## Do's and Don'ts
 
 ### Do:
 
-- **Do** hacer que el entregable sea el objeto más oscuro y pesado de su módulo, con su estado vacío escrito cuando no hay archivo.
-- **Do** usar el azul de marca en un único campo grande por vista, más los estados funcionales de filtro activo, foco y selección.
-- **Do** distinguir el tipo de trabajo por etiqueta escrita.
-- **Do** tematizar lo que el navegador pinta por defecto: selección, caret, `accent-color`, barra de desplazamiento, anillo de foco (`2px` de marca, `offset 3px`) y desplazamiento del subrayado (`0.18em`).
-- **Do** mover solo para confirmar estado, con `--fast` (120ms) para color y borde y `--base` (180ms) para desplazamiento, siempre con `--ease`; y respetar `prefers-reduced-motion`.
-- **Do** cerrar cada tarjeta con un solo destino tabulable, expandiendo el enlace del título con `::after { inset: 0 }`.
-- **Do** diseñar el vacío y el sin-resultados como piezas (rectángulo punteado, disco de icono, texto y salida).
-- **Do** marcar visiblemente el contenido de ejemplo con la banderola punteada mientras no lleguen los datos reales.
+- **Do** usar el trío crema–azul–carbón como materiales y el cian como señal activa.
+- **Do** mantener la carpeta y la lista de archivos como las dos pruebas decisivas de identidad.
+- **Do** mostrar tipo, fecha de publicación y participación del equipo antes de pedir que se abra una entrada.
+- **Do** usar SVG geométrico o CSS para iconos, señales y siluetas.
+- **Do** mantener controles táctiles de al menos 44px, foco visible y estado textual.
+- **Do** conservar evidencia real a tamaño útil y declarar explícitamente cualquier pendiente.
+- **Do** quitar rotación, superposición y movimiento cuando el viewport o la preferencia del usuario lo exijan.
 
 ### Don't:
 
-- **Don't** poner la cara display en nada que deba leerse: es identidad, no información.
-- **Don't** añadir sombras de ningún tipo. La planitud es el sistema.
-- **Don't** repartir el azul de marca en varios elementos pequeños de la misma vista.
-- **Don't** anidar módulos dentro de módulos.
-- **Don't** usar un kicker o antetítulo encima de un encabezado: el encabezado se sostiene solo. (La cabecera de detalle de entrada incumple esto hoy; es un defecto que arrastra el build, no una regla del sistema.)
-- **Don't** convertir la píldora en un botón de acción ni el botón sólido en píldora.
-- **Don't** codificar categorías con color, ni numerar secciones (01 / 02 / 03) salvo que el orden sea información necesaria.
-- **Don't** animar el índice al cargar: sesenta tarjetas entrando son una barrera a la evaluación.
-- **Don't** obtener la distorsión con `transform: scaleX()` ni con `font-stretch` sobre una fuente estática; se usa el eje real de Archivo Variable.
-- **Don't** usar texto con degradado, salvo la única excepción autorizada: la mitad "Nova" del wordmark, que reproduce el degradado real del logotipo aportado (ver Colors → Degradado del logotipo). Ningún otro texto del sitio lleva degradado.
-- **Don't** usar una fuente del sistema como voz de identidad, iconos de emoji o imágenes de stock genéricas.
+- **Don't** convertir el índice o la portada en una cuadrícula de tarjetas genéricas.
+- **Don't** regresar a una consola monocroma a pantalla completa, neón gamer, glassmorphism, gradientes o fondos de código decorativo.
+- **Don't** usar eyebrows decorativos sobre títulos; rutas y metadatos deben tener función informativa.
+- **Don't** usar emoji, caracteres tipográficos o glifos de fuente como iconografía de producto.
+- **Don't** aplicar borde exterior y sombra a la vez a una ficha ya elevada.
+- **Don't** introducir colores arbitrarios por tipo, tecnología o integrante.
+- **Don't** inventar capturas, nombres, fechas, porcentajes, repositorios, commits o afirmaciones académicas.
+- **Don't** esconder navegación, evidencia o metadatos esenciales detrás de hover.
