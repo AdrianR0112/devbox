@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-labelledby="title desc">
+  <title id="title">Portada temporal de DevNova</title>
+  <desc id="desc">Composición editorial azul y crema con una carpeta de proyecto y una ventana de terminal.</desc>
+  <rect width="1600" height="900" fill="#f7f3e8"/>
+  <rect x="74" y="72" width="1452" height="756" rx="32" fill="#155eef"/>
+  <path d="M150 266h424l70-82h806c42 0 76 34 76 76v460c0 42-34 76-76 76H150c-42 0-76-34-76-76V342c0-42 34-76 76-76Z" fill="#28c7e8"/>
+  <rect x="142" y="332" width="1316" height="394" rx="28" fill="#155eef"/>
+  <rect x="884" y="404" width="488" height="240" rx="18" fill="#121419"/>
+  <circle cx="920" cy="438" r="8" fill="#28c7e8"/>
+  <path d="M950 438h214M928 486l24 20-24 20M976 526h154" fill="none" stroke="#fffcf4" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="154" y="434" fill="#fffcf4" font-family="Arial, sans-serif" font-size="42" font-weight="700" letter-spacing="2">DEVNOVA</text>
+  <text x="154" y="548" fill="#fffcf4" font-family="Arial, sans-serif" font-size="92" font-weight="700">Entrada en preparación</text>
+  <text x="158" y="616" fill="#dbe7ff" font-family="Consolas, monospace" font-size="25">portada-temporal.svg · reemplazar con evidencia real</text>
+</svg>

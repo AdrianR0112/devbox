@@ -2,110 +2,320 @@
 
 <!-- impeccable:product-schema 1 -->
 
+## Nombre
+
+**DevNova**
+
+**Lema:** “Ideas que compilan, proyectos que evolucionan.”
+
+El nombre y el lema son compromisos de marca confirmados. En navegación, metadatos, pie de página y mensajes de sistema se usa siempre “DevNova”.
+
 ## Platform
 
 web
 
 ## Stack
 
-Astro, sitio estático sin backend. El contenido se autoriza como archivos Markdown/MDX (o JSON) versionados en el repositorio; no hay base de datos, autenticación ni subida desde el navegador. Deploy en **Cloudflare Pages** (sin ruta base; `site` apunta al dominio de Pages).
+- **Framework:** Next.js con App Router.
+- **Entrega:** exportación estática mediante `output: 'export'`.
+- **Contenido:** archivos Markdown versionados en el repositorio, interpretados con `gray-matter` y `marked`.
+- **Despliegue objetivo:** Cloudflare Pages.
+- **Persistencia:** no hay base de datos, CMS, autenticación ni servidor propio.
+- **Flujo editorial:** crear o editar un `.md`, añadir recursos, revisar y hacer commit.
+
+La elección preserva un sitio rápido, auditable y de bajo mantenimiento: el contenido y su historial viven junto al código.
 
 ## Users
 
-**Usuario primario: el profesor que evalúa.** Llega normalmente desde un enlace o listado, a menudo sin contexto previo de la entrega concreta, y necesita localizar el trabajo correcto, verificar que está completo y descargarlo o abrirlo. Su éxito es cerrar la evaluación sin preguntar nada al grupo.
+### Audiencia principal: docente
 
-**Autores: un grupo de 6 estudiantes que se presenta como un equipo de desarrollo.** Publican mediante archivos en el repositorio, no a través de una interfaz. No existen cuentas ni permisos: el control de acceso es el propio repositorio. El grupo tiene roles repartidos como los de una empresa de software (gestión, análisis y QA, frontend, backend, UX/UI, base de datos), y esa estructura es parte de lo que el sitio debe comunicar.
+Revisa y evalúa entregas de la materia **Desarrollo asistido por software**. Normalmente llega desde un enlace del aula virtual o desde una entrega directa y busca una evidencia concreta, no una experiencia de exploración larga.
 
-**Audiencia secundaria: el propio grupo**, que consulta lo ya publicado como archivo de su trabajo. No es el caso de uso que manda en las decisiones de diseño.
+Necesita poder:
+
+1. Reconocer en segundos qué es DevNova y a qué materia pertenece.
+2. Encontrar un proyecto, taller o deber por título, tipo o tecnología.
+3. Identificar la fecha de publicación sin abrir cada entrada.
+4. Leer el desarrollo completo y verificar portada, repositorio, tecnologías y conclusiones.
+5. Confirmar que los seis integrantes participaron en todas las publicaciones.
+
+### Autores: equipo de seis integrantes
+
+Publican y mantienen el expediente del curso durante el semestre. Los seis integrantes forman parte de todas las entradas; la autoría se resuelve automáticamente desde `data/equipo.js` y no se repite en cada Markdown. El sistema debe tolerar contribuciones paralelas y no exigir conocimientos de administración de contenido más allá de Markdown, Git y la estructura acordada.
+
+### Audiencia secundaria
+
+Compañeros de curso y lectores públicos pueden consultar el sitio como referencia académica. No son la audiencia que gobierna las decisiones de producto.
 
 ## Product Purpose
 
-DevBox es el sitio público donde un grupo de 6 estudiantes publica sus deberes, talleres y proyectos como entradas de blog, para que sean encontrados, revisados y descargados. Existe para que un trabajo entregado deje de vivir en un archivo suelto y pase a tener una URL estable, con su autoría, su fecha y su entregable adjunto.
+DevNova es el **repositorio editorial público de aprendizaje** de un equipo de Software. Reúne deberes, talleres y proyectos en una experiencia que combina la claridad de un expediente académico con la lógica reconocible de un repositorio de desarrollo.
 
-Éxito = el profesor abre el sitio, encuentra la entrega buscada y accede al trabajo sin fricción; el grupo publica una entrada nueva haciendo commit de un archivo.
+El producto existe para:
+
+- centralizar el trabajo del semestre;
+- hacer verificable cada entrega;
+- conservar el contexto y la evolución de los proyectos;
+- declarar de forma consistente la participación de todo el equipo;
+- reducir el tiempo que el docente tarda en encontrar y comprobar evidencia;
+- presentar el crecimiento técnico del equipo sin convertir el sitio en un portafolio comercial.
+
+El producto tiene éxito cuando una persona que llega por primera vez puede identificar la entrega correcta, comprender su alcance y abrir su evidencia principal en menos de un minuto.
 
 ## Positioning
 
-No es una plataforma de entregas ni un LMS: no gestiona plazos, calificaciones ni cuentas. Es la bitácora pública del grupo, donde el repositorio es la fuente de verdad y cada entrega es un documento versionado y citable. Un blog genérico no distingue tipos de trabajo académico ni carga entregables; una plataforma de entregas no deja rastro público ni reutilizable.
+DevNova no es un blog de opinión, un tablero de tareas genérico ni un portafolio de contratación. Es un **expediente académico navegable como un repositorio creativo**: cada publicación funciona como un archivo versionado que muestra qué se hizo, quién lo hizo, con qué tecnología, en qué momento y dónde puede verificarse.
 
-El grupo se presenta con lenguaje de equipo profesional —misión, visión, cargos definidos— y no como un conjunto de estudiantes entregando tareas sueltas. DevBox es, en consecuencia, a la vez el archivo evaluable del curso y la carta de presentación del equipo. Cuando ambas lecturas compiten, gana la evaluable.
+La evidencia tiene prioridad sobre la autopromoción. El lenguaje visual puede ser expresivo, pero los datos académicos y el acceso al repositorio nunca quedan subordinados a la decoración.
 
 ## Operating Context
 
-- La publicación ocurre en el flujo de trabajo del desarrollador: crear archivo → commit → deploy automático en Cloudflare Pages.
-- La consulta ocurre en navegador, previsiblemente desktop en el caso del profesor, pero el acceso desde móvil debe funcionar.
-- Los trabajos se acumulan a lo largo de un curso: el volumen de entradas crece y la recuperación se vuelve el problema real con el tiempo.
-- Tres tipos de contenido conviven bajo el mismo sistema: **deberes**, **talleres** y **proyectos**.
+- El docente suele revisar varias entregas en una sesión y necesita escanear antes de leer.
+- El sitio se consulta en escritorio durante evaluación, pero debe funcionar completamente en móvil.
+- El contenido crece de forma incremental durante el semestre y permanece disponible como historial.
+- Toda entrada visible es una publicación del blog y tiene una fecha de publicación obligatoria.
+- Las tecnologías sirven para orientar, filtrar y relacionar contenido.
+- Los proyectos extensos pueden registrar avances sucesivos, mientras que un deber o taller puede resolverse en una sola publicación.
+- El repositorio Git es tanto fuente editorial como parte de la evidencia del trabajo.
 
-**Rutas confirmadas (tres páginas):**
+## Information Architecture
 
-1. **Home** — entrada al sitio; presenta DevBox y da acceso a lo más reciente.
-2. **Entradas / Blog** — el índice completo de deberes, talleres y proyectos, con su filtrado. Cada entrada tiene además su propia página de detalle.
-3. **Nosotros** — los seis integrantes con nombre, fotografía y cargo, más la misión y la visión del equipo.
+### Navegación principal
+
+1. **Inicio** (`/`): presenta de forma permanente qué es DevNova, su vínculo con Desarrollo Asistido por Software y el flujo general de aprendizaje; después ofrece accesos a las colecciones y la actividad reciente.
+2. **Entregas** (`/entradas/`): índice completo con búsqueda y filtros.
+3. **Detalle de entrega** (`/entradas/[slug]/`): portada, hoja lateral de metadatos y recursos, desarrollo Markdown, reflexión y navegación contigua.
+4. **Nosotros** (`/nosotros/`): misión, visión y perfiles del equipo.
+
+La vista de detalle pertenece conceptualmente a Entregas; no añade un cuarto elemento a la navegación global.
+
+### Ejes de organización
+
+- **Tipo:** Proyecto, Taller, Deber.
+- **Tiempo:** fecha de publicación.
+- **Tecnología:** etiquetas controladas, por ejemplo React, Git, UML o Testing.
+- **Participación:** los seis integrantes en todas las entradas.
+
+Tipo y cronología son los ejes primarios. Tecnología complementa la búsqueda, sin convertir la interfaz en un panel de filtros complejo.
+
+## Primary Journeys
+
+### 1. Verificar una entrega concreta
+
+1. El docente llega a Inicio o directamente al índice.
+2. Busca por título o tecnología, o filtra por tipo.
+3. Escanea tipo y fecha de publicación.
+4. Abre la entrada.
+5. Lee el desarrollo y revisa la portada y el contexto.
+6. Abre el repositorio en una pestaña nueva.
+
+### 2. Comprender la evolución del semestre
+
+1. La persona reconoce el propósito del blog y su flujo general de desarrollo asistido.
+2. Recorre las entregas en orden cronológico inverso.
+3. Identifica avances relacionados de un mismo proyecto.
+4. Navega a la entrega anterior o siguiente sin regresar al índice.
+
+### 3. Publicar una entrada
+
+1. Un integrante duplica la plantilla Markdown.
+2. Completa metadatos y contenido sin tocar componentes React.
+3. Añade una portada local o remota con texto alternativo y enlaza el repositorio.
+4. Ejecuta la validación local y revisa la vista generada.
+5. Hace commit y abre la contribución para revisión.
 
 ## Capabilities and Constraints
 
-**Confirmado que existe:**
-- Entradas escritas en Markdown/MDX o JSON dentro del repositorio.
-- Cada entrada puede contener: bloques de **código con resaltado de sintaxis** (posiblemente varios lenguajes), **archivos descargables** (PDF, .zip, .docx del entregable), **capturas e imágenes** del resultado, y **enlaces a demo o repositorio** (GitHub, despliegue en vivo, embebido).
-- Autoría por entrada: seis autores posibles.
-- Clasificación por tipo de trabajo: deber / taller / proyecto.
+### Capacidades obligatorias
 
-**Confirmado que NO existe:**
-- Sin cuentas, sin login, sin permisos.
-- Sin formulario de subida ni backend.
-- Sin CMS externo.
-- Sin comentarios ni reacciones.
+- Mostrar todas las entradas publicadas del semestre.
+- Buscar por título, resumen, tecnología y cuerpo de la entrada.
+- Filtrar por tipo sin perder la referencia del conjunto completo.
+- Exponer la fecha de publicación en el índice y en el detalle.
+- Declarar que todo el equipo participa en cada entrada.
+- Enlazar al repositorio real con una acción clara.
+- Exigir una única portada en entradas reales, local o remota, siempre con texto alternativo.
+- Relacionar entregas contiguas y avances de un mismo proyecto cuando exista esa relación.
+- Mostrar misión, visión y los seis integrantes con nombre, foto, rol y GitHub.
+- Funcionar sin JavaScript para la lectura principal; la búsqueda y los filtros pueden mejorar progresivamente la experiencia.
 
-**Sin decidir (no inventar):**
-- Taxonomía concreta más allá de deber/taller/proyecto (materias, semestres, unidades): pendiente de los datos reales del grupo.
-- Dominio final.
-- Si las entradas antiguas requieren archivado o paginación específica.
+### Restricciones
+
+- Todo debe poder compilarse como sitio estático.
+- Ninguna función esencial depende de una cuenta, una API privada o un runtime de servidor.
+- No se inventan proyectos, autores, notas, métricas, testimonios ni datos institucionales.
+- El contenido académico se publica en español.
+- Los enlaces externos se identifican y se abren de forma segura.
+- El sitio debe conservar buen rendimiento aun cuando aumente la cantidad de entradas.
+
+### Fuera de alcance inicial
+
+- Comentarios públicos.
+- Calificaciones o rúbricas interactivas.
+- Autenticación y perfiles editables.
+- Panel de administración.
+- Sincronización automática con GitHub.
+- Notificaciones, correo o calendario.
+- Analítica individual de integrantes.
+
+## Content Model
+
+Cada archivo de `content/entradas/` representa una publicación. Los campos deben validarse durante la compilación.
+
+El esquema es deliberadamente pequeño. La compilación exige una fecha de publicación válida y la participación se obtiene automáticamente del registro global del equipo.
+
+### Frontmatter requerido
+
+| Campo | Tipo | Regla |
+|---|---|---|
+| `titulo` | texto | Claro, específico y único. |
+| `tipo` | enum | `proyecto`, `taller` o `deber`. |
+| `fecha` | fecha ISO | Fecha de publicación. |
+| `portada` | texto | Ruta bajo `/images/entradas/` o URL HTTPS. Los enlaces compartidos de Google Drive se normalizan. Obligatoria salvo en muestras. |
+| `portadaAlt` | texto | Descripción alternativa útil de la portada. Obligatoria cuando existe `portada`. |
+| `resumen` | texto | Una síntesis breve orientada a la evidencia. |
+| `repo` | URL | Repositorio verificable; si aún no existe, se declara explícitamente como pendiente. |
+| `tecnologias` | lista | Vocabulario consistente y reutilizable. |
+
+### Frontmatter opcional
+
+| Campo | Tipo | Uso |
+|---|---|---|
+| `proyecto` | identificador | Agrupa avances de un mismo proyecto. |
+| `commit` | texto | Hash corto o referencia de hito relevante. |
+| `rama` | texto | Rama asociada cuando aporte contexto. |
+| `destacada` | booleano | Permite fijar una entrega pertinente en Inicio. |
+| `muestra` | booleano | Distingue contenido demostrativo de evidencia real. |
+
+### Cuerpo de la entrada
+
+La estructura editorial recomendada es:
+
+1. **Objetivo** — qué debía resolverse.
+2. **Proceso** — decisiones, herramientas y evolución.
+3. **Resultado** — qué funciona y qué quedó fuera.
+4. **Evidencia** — portada, repositorio y, si aporta valor, commit o rama.
+5. **Reflexión** — aprendizaje, dificultad y siguiente mejora.
+
+El título principal vive en el frontmatter y el cuerpo comienza en `##`. Los encabezados pueden adaptarse al tipo de actividad, pero una entrada nunca debe omitir evidencia.
+
+El cuerpo admite párrafos, títulos, subtítulos, listas, citas, tablas, separadores, enlaces, imágenes Markdown, código inline y bloques delimitados por triple acento grave. Las imágenes intercaladas pueden proceder de `/images/entradas/`, de una URL HTTPS directa o de un enlace público de Google Drive y siempre incluyen texto alternativo. Los bloques muestran el lenguaje declarado y permiten copiar su contenido.
+
+### Portadas locales y remotas
+
+- Para una portada local, copia el archivo a `public/images/entradas/<slug>/` y usa una ruta como `/images/entradas/<slug>/portada.webp`.
+- Para una portada remota, usa una URL HTTPS directa o un enlace público de archivo de Google Drive.
+- Las rutas locales se validan durante la compilación; una URL remota se valida por formato y usa la portada temporal si falla al cargar.
+- `imagenes` y `capturas` ya no forman parte del esquema: la única imagen administrada por frontmatter es `portada`.
+
+## Publication Semantics
+
+- **Publicado:** el archivo aparece en el sitio y tiene una fecha ISO válida en `fecha`.
+- No existen estados de proceso, porcentajes, unidad, semana ni fecha de entrega en el modelo editorial.
+- Los seis integrantes registrados forman parte de cada publicación sin declarar `autores` en el frontmatter.
+
+## Editorial Voice
+
+- Clara, directa y técnica sin sonar burocrática.
+- Juvenil por su energía, no por usar jerga artificial.
+- Escrita en primera persona plural cuando habla el equipo y en voz descriptiva cuando documenta una entrega.
+- Centrada en decisiones y evidencia: “qué hicimos”, “por qué”, “qué comprobamos”.
+- Honesta frente a límites, errores y trabajo pendiente.
+
+### Convenciones de microcopy
+
+- Usar **Entregas** como término paraguas.
+- Usar **Proyecto**, **Taller** y **Deber** como nombres visibles de tipo.
+- Preferir “Ver repositorio” frente a “Haz clic aquí”.
+- Usar “Fecha de publicación” para el dato temporal de cada entrada.
 
 ## Brand Commitments
 
-Nombre del producto: **DevBox**.
+- **Nombre:** DevNova.
+- **Lema:** “Ideas que compilan, proyectos que evolucionan.”
+- **Concepto:** repositorio creativo de aprendizaje y desarrollo de software.
+- **Personalidad:** organizada, dinámica, profesional, juvenil y tecnológica.
+- **Referencia vinculante:** estética editorial moderna y minimalista con grandes titulares sans serif, composición asimétrica y metáforas de carpetas, ventanas y tarjetas.
+- **Recursos propios del mundo Dev:** código, terminal, commits, ramas, carpetas y archivos.
+- **Paleta comprometida:** azul eléctrico, cian, negro carbón y blanco crema.
 
-**Misión (texto vinculante, literal):** "Crear soluciones de software innovadoras y a la medida que impulsen la eficiencia y el crecimiento de nuestros clientes."
-
-**Visión (texto vinculante, literal):** "Ser el referente regional en desarrollo tecnológico, reconocidos por la calidad de nuestros productos digitales y nuestra capacidad de adaptación."
-
-Ambos textos los aportó el usuario y se reproducen sin reescribir. Fijan la voz del sitio: el equipo habla como empresa de desarrollo, no como grupo de estudiantes. Nótese que hablan de "clientes" y de posición regional; ninguna otra afirmación comercial (cartera de clientes, cifras, años de operación, servicios contratables) está confirmada y ninguna puede inventarse a partir de estas dos frases.
-
-No hay logotipo. El mundo visual está fijado en DESIGN.md a partir de una referencia gráfica aportada por el usuario.
+La referencia visual orienta la composición y el carácter; no autoriza copiar nombres, textos, fotografías, marcas ni estructura de portafolio de la pieza original.
 
 ## Evidence on Hand
 
-**Entregado y en uso (`src/data/team.json`):** los seis integrantes con nombre, cargo y ruta de imagen.
+### Disponible
 
-| Nombre | Cargo |
-|---|---|
-| Kevin Peñafiel | Analista de Requisitos y QA |
-| Adrian Romero | Desarrollador Frontend |
-| Steveen Paredes | Project Manager |
-| Steeven Toala | Desarrollador Backend |
-| Erick Agilar | Diseñador UX/UI |
-| Gabriel Llerena | Arquitecto DB |
+- Proyecto Next.js existente y funcional.
+- Entradas Markdown de muestra o trabajo real en `content/entradas/`.
+- Capturas y enlaces a repositorios reales indicados por el usuario como disponibles.
+- Estructura de equipo en `data/equipo.js`.
+- Misión, visión, nombres y roles confirmados para los seis integrantes.
+- Imagen de referencia editorial proporcionada en esta solicitud.
 
-Todos figuran con la biografía "estudiante", que confirma el contexto académico detrás del lenguaje corporativo de la misión y la visión.
+### Pendiente de contenido confirmado
 
-**Pendiente y no inventable:**
+- Fotos y enlaces de GitHub definitivos de los seis integrantes; sus nombres y roles ya están confirmados.
+- Institución, carrera, paralelo, periodo académico y nombre del docente, si deben mostrarse.
+- Dominio y repositorio público definitivo de DevNova.
 
-- **Fotografías.** Solo Kevin Peñafiel tiene imagen propia (`/images/kvn02.jpg`); los otros cinco apuntan al mismo archivo genérico `/images/images.jpg`. El sistema degrada a un avatar de iniciales en vez de repetir una foto que no corresponde a la persona.
-- **Ortografía de "Erick Agilar"** — posible errata de "Aguilar", sin confirmar. No se corrige sin permiso del interesado.
-- **Trabajos terminados.** El usuario declara tenerlos, pero aún no están en el repositorio. Las entradas actuales son de ejemplo y están marcadas visiblemente como marcador de posición.
-- Materia, institución, semestre y fechas reales de entrega.
+### Prohibido inventar
 
-No hay testimonios, métricas, clientes, prensa ni logotipo. Las dos frases de misión y visión son la única declaración institucional existente y no autorizan derivar ninguna otra.
+- Calificaciones, aprobación del docente o métricas de rendimiento.
+- Testimonios y citas.
+- Nombres, cargos o identidades de integrantes.
+- Proyectos, commits o repositorios que no existan.
+- Logos institucionales no entregados o no autorizados.
+
+## Success Criteria
+
+### Experiencia
+
+- La identidad y propósito de DevNova son comprensibles en el primer viewport.
+- Una entrega concreta puede localizarse mediante navegación, filtro o búsqueda en pocos pasos.
+- Tipo y fecha de publicación son visibles antes de abrir el detalle.
+- Portada, desarrollo textual y repositorio aparecen como evidencia prioritaria en el detalle.
+- La interfaz sigue siendo legible y navegable con teclado, lector de pantalla y zoom al 200 %.
+
+### Contenido
+
+- Toda entrada publicada tiene tipo, fecha de publicación, resumen, tecnologías y evidencia.
+- Todas las entradas declaran la participación del equipo completo desde una única fuente de datos.
+- Las muestras están identificadas y no pueden confundirse con trabajos reales.
+
+### Técnica
+
+- La compilación estática falla de forma comprensible ante frontmatter inválido.
+- No hay enlaces internos rotos ni recursos ausentes en producción.
+- La lectura esencial no depende de interacción cliente.
+- El sitio conserva objetivos de rendimiento compatibles con una revisión rápida en conexiones medias.
 
 ## Product Principles
 
-1. **La evaluación manda.** Ante un conflicto entre lucir bien y dejar que el profesor encuentre y verifique una entrega, gana encontrar y verificar.
-2. **El repositorio es la interfaz de autoría.** Publicar nunca debe requerir más que añadir un archivo; cualquier función que exija un backend está fuera del producto.
-3. **Una entrega es recuperable, no solo visible.** El entregable real —archivo, repo o demo— debe estar a un clic desde la entrada, no descrito en prosa.
-4. **La autoría es explícita.** Con seis personas compartiendo un sitio, cada entrada declara sin ambigüedad quién la hizo y cuándo.
-5. **Escala por acumulación.** El sistema se diseña para el estado con muchas entradas al final del curso, no para el estado vacío del primer día.
+1. **La evidencia antes que el discurso.** Capturas, repositorio y participación del equipo son contenido principal.
+2. **Encontrar antes que explorar.** La expresión editorial nunca dificulta localizar una entrega.
+3. **La evolución queda visible.** El semestre se entiende como historial, no como colección de piezas aisladas.
+4. **Publicar cuesta un archivo y un commit.** El flujo editorial se mantiene pequeño y auditable.
+5. **La fecha ordena el archivo.** Toda entrada publicada declara cuándo apareció.
+6. **Nada fabricado.** Los vacíos se señalan como pendientes.
+7. **Una identidad, múltiples densidades.** Inicio puede ser expresivo; índice y detalle deben conservar máxima claridad.
 
 ## Accessibility & Inclusion
 
-No se estableció ningún requisito normativo específico. Aplica el estándar base: contraste suficiente, navegación por teclado, y bloques de código y descargas legibles por lector de pantalla.
+- Objetivo mínimo: WCAG 2.2 nivel AA para contenido y controles.
+- Navegación completa por teclado con foco visible.
+- Enlace “Saltar al contenido”.
+- Contraste mínimo de 4.5:1 para texto normal y 3:1 para texto grande y componentes gráficos esenciales.
+- El color nunca comunica por sí solo tipo o selección.
+- La portada y las imágenes insertadas en Markdown incluyen texto alternativo útil.
+- Las animaciones respetan `prefers-reduced-motion` y no bloquean la lectura.
+- El orden del DOM conserva una lectura lógica aunque la composición visual sea asimétrica.
+- Controles táctiles con área mínima de 44 × 44 px.
+- Fechas escritas de forma inequívoca en español; los valores máquina usan ISO.
+
+## Open Decisions
+
+- Datos institucionales que aparecerán en la interfaz.
+- Vocabulario definitivo de tecnologías.
+- Reglas para elegir la entrega destacada en Inicio.
+
+Estas decisiones deben resolverse con contenido real; no bloquean la definición del sistema ni la navegación base.

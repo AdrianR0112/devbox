@@ -1,18 +1,7 @@
-# build
-dist/
-.astro/
-
-# dependencias
 node_modules/
-
-# entorno
-.env
-.env.production
-
-# sistema
+.next/
+out/
 .DS_Store
-Thumbs.db
-
-# impeccable: evidencia de revisión y configuración local
-.impeccable/review/
 .impeccable/config.local.json
+.impeccable/review/
+.impeccable/questions/
